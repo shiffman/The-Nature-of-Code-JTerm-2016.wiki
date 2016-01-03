@@ -1,0 +1,19 @@
+1. Sign up for a github account to be able to edit this wiki.
+1. [Sign up for the class google group](https://groups.google.com/a/itp.nyu.edu/group/nature-of-code-abu-dhabi?hl=en).
+2. Read p. 8-41 of Form + Code
+2. Read chapters 1-3 of Getting Started with p5.js
+3. [Watch any of these videos: 1.0-1.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) that you find helpful. 
+3. (completed in class) Using [p5.js](http://p5js.org/), create your own screen drawing: abstract design, self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.  [Here's a simple example](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/blob/master/examples/01_basics/01_color/sketch.js).
+3. Follow the blog setup instructions at netid.imnyuad.com/blog. 
+4. After reading the beginning of [Form+Code](http://formandcode.com/) and looking at [example computational media projects](https://github.com/ITPNYU/ICM-2015/wiki/Projects) write a blog post about how computation applies to something *your* interests.  This could be your major, a different class you took last term, a personal hobby, or a cause you care about.  What projects do you imagine making this term?
+5. In the same blog post (or a new one), document the process of creating the above two sketches.  What pitfalls did you run into?  What could you not figure out how to do? [Here](http://www.peachriot.com/pizza-pizza/) [are](http://www.ndhubbard.com/itp/shades-in-processing/) [some](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) [examples](http://www.martsromero.com/hw-1-skyhigh-itp/).
+  - Note that the total writing requirement for the term is 7,000 words so you'll want to keep each post around 700 words to keep up.
+6. Contribute any questions below.
+7. Add a link to your sketch running online and your blog post(s) below.
+
+### Questions
+* your question here
+
+### Add Link Your Homework
+* Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
+* Name: [sketch name](sketch url), [blog post](blog post url) - any other comments
