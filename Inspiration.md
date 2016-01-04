@@ -1,3 +1,8 @@
+## Last year JTerm
+* [Smoky Truth by Benny](http://pyl266.imnyuad.com/Final%20Project%20Revision/)
+* [Barclay's Premier League by Talha](http://tj626.imnyuad.com/final_project/)
+* [Global Warming by Nkos'khona](http://nmm380.imnyuad.com/Project/)
+
 ### Processing / p5.js
 * [Processing Exhibition](http://processing.org/exhibition/)
 * [p5.js Gallery](http://p5js.org/gallery/)
