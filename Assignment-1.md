@@ -19,4 +19,4 @@
 
 ### Add Link Your Homework
 * Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
-* Dan: [My static thing](link from web editor share), [my animated one](link form animted one), [blog post](http://dts204.nyuad.im/blog/2016/01/04/this-is-my-first-homework/)
+* Dan: [My static thing](link from web editor share), [my animated one](http://p5ide.herokuapp.com/view/568bfff45440b10300c2c0c5), [blog post](http://dts204.nyuad.im/blog/2016/01/04/this-is-my-first-homework/)
