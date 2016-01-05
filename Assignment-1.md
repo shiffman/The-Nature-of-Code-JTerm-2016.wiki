@@ -6,9 +6,11 @@
 ## Reading
 2. p. 8-41 of Form + Code
 2. chapters 1-3 of Getting Started with p5.js
+3. [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf), Tim Berners-Lee
 
 ## Videos
 3. [Youtube Video Lessons](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA). These are optional, watch whatever you find most helpful.  1.0-2.2 were covered mostly in class.  2.3 - 2.5 include additional material that will help you with your assignment.
+1. Casey Reas [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations
 
 ## Sketches
 1. (completed in class) Using [p5.js](http://p5js.org/), create your own screen drawing: abstract design, self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.  [Here's a simple example](http://p5ide.herokuapp.com/editor#?sketch=56899c0c66d9570300507582).
@@ -19,7 +21,7 @@
 
 ## Blog post
 1. Follow the blog setup instructions at netid.nyuad.im/blog. 
-2. After reading the beginning of [Form+Code](http://formandcode.com/) and looking at [example computational media projects](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Inspiration) write a blog post about how computation applies to something *your* interests.  This could be your major, a different class you took last term, a personal hobby, or a cause you care about.  What projects do you imagine making this term?
+2. After reading the beginning of [Form+Code](http://formandcode.com/), [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) and looking at [example computational media projects](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Inspiration) write a blog post about how computation applies to something *your* interests.  This could be your major, a different class you took last term, a personal hobby, or a cause you care about.  What projects do you imagine making this term?
 3. In the same blog post (or a new one), document the process of creating the above two sketches.  What pitfalls did you run into?  What could you not figure out how to do?  How was the experience of using the web editor?  Did you post any issues to github?
   - Example blog posts: [thinh](http://tt1091.imnyuad.com/blog/?p=14), [jean](http://jne241.imnyuad.com/blog/?p=4), [rebecca](http://www.peachriot.com/pizza-pizza/), [nick](http://www.ndhubbard.com/itp/shades-in-processing/).
   - Note that the total writing requirement for the term is 7,000 words so you'll want to keep each post around 700 words to keep up.
