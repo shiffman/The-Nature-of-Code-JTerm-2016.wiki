@@ -21,7 +21,7 @@
 1. Follow the blog setup instructions at netid.nyuad.im/blog. 
 2. After reading the beginning of [Form+Code](http://formandcode.com/) and looking at [example computational media projects](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Inspiration) write a blog post about how computation applies to something *your* interests.  This could be your major, a different class you took last term, a personal hobby, or a cause you care about.  What projects do you imagine making this term?
 3. In the same blog post (or a new one), document the process of creating the above two sketches.  What pitfalls did you run into?  What could you not figure out how to do?  How was the experience of using the web editor?  Did you post any issues to github?
-  - Example blog posts: [thinh](http://tt1091.imnyuad.com/blog/?p=14), [jean](http://jne241.imnyuad.com/blog/?p=4), [rebecca](http://www.peachriot.com/pizza-pizza/), [nick](http://www.ndhubbard.com/itp/shades-in-processing/.
+  - Example blog posts: [thinh](http://tt1091.imnyuad.com/blog/?p=14), [jean](http://jne241.imnyuad.com/blog/?p=4), [rebecca](http://www.peachriot.com/pizza-pizza/), [nick](http://www.ndhubbard.com/itp/shades-in-processing/).
   - Note that the total writing requirement for the term is 7,000 words so you'll want to keep each post around 700 words to keep up.
 
 ## Link below
