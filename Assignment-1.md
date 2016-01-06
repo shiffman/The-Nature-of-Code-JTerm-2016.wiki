@@ -37,4 +37,4 @@
 * Dan: [My static thing](link from web editor share), [my animated one](http://p5ide.herokuapp.com/view/568bfff45440b10300c2c0c5), [blog post](http://dts204.nyuad.im/blog/2016/01/04/this-is-my-first-homework/)
 * Aadi: [Slightly Animated] (http://p5ide.herokuapp.com/view/568bfbfc5440b10300c2c09b), [Animated] (http://p5ide.herokuapp.com/view/568b2ec9d683dc0300c2c4fe), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/05/homework-1/)
 * Rami: [Empire state Building] (http://p5ide.herokuapp.com/view/568c43544b1e570300c165d7), [Animated] (http://p5ide.herokuapp.com/view/568c60562fc10703003b5647), [Blog post] (http://rha257.nyuad.im/blog/index.php/2016/01/06/homework-1/)
-* Lucas: [Ant](http://p5ide.herokuapp.com/view/568bdff85440b10300c2bfdc), [Planet/Atom Building](http://p5ide.herokuapp.com/view/568bfcad5440b10300c2c0b6),[Blog Post](http://lf1345.nyuad.im/blog/2016/01/04/on-ants-bugs-and-planets/)
+* Lucas: [Ant](http://p5ide.herokuapp.com/view/568bdff85440b10300c2bfdc), [Planet/Atom Building](http://p5ide.herokuapp.com/view/568bfcad5440b10300c2c0b6), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/04/on-ants-bugs-and-planets/)
