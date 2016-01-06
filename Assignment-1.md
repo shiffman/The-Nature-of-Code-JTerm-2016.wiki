@@ -43,4 +43,4 @@
 [Blog post] (http://tk1578.nyuad.im/blog/2016/01/06/homework-1/)
 * Christos: [Christmas] (http://p5ide.herokuapp.com/view/568ca1469bad3e030043ae33), [Atom](http://p5ide.herokuapp.com/view/568ca66b9bad3e030043ae51), [Blog Post](http://cz930.nyuad.im/blog/2016/01/06/assignment-%CE%B1/)
 * Tanya: [Pizza] (http://p5ide.herokuapp.com/view/568c9f26f614500300213a82) , [Mouse brings Snake to Life] (http://p5ide.herokuapp.com/view/568c9fa2f614500300213a8b), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/06/assignment-1/)
-* Mounir: [Alien] (http://p5ide.herokuapp.com/view/568bf9855440b10300c2c065) , [SETI] (http://p5ide.herokuapp.com/view/568cbdcef60b940300d5f181), [Blog Post Pending]
+* Mounir: [Alien] (http://p5ide.herokuapp.com/view/568bf9855440b10300c2c065), [SETI] (http://p5ide.herokuapp.com/view/568cbdcef60b940300d5f181), [Blog Post Pending]
