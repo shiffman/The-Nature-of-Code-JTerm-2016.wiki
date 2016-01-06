@@ -11,6 +11,16 @@
 * [Video tutorial about concept of Fractals](https://www.youtube.com/watch?v=-wiverLQl1Q) -- this is from a video series about Processing (not p5.js) but the concepts are the same.
 * [Video tutorial about perlin noise](https://www.youtube.com/watch?v=8ZEMLCnn8v0) -- this is from a video series about Processing (not p5.js) but the concepts are the same.
 
+## Example Code
+* [All code from the video tutorials](https://github.com/shiffman/Video-Lesson-Materials/tree/master/code_p5.js)
+* [Example code from GSWP5 book](https://github.com/lmccart/gswp5.js-code)
+* [Conditionals examples from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp05_conditionals)
+* [Loops examples from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp06_loops)
+* [Functions examples from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
+* [In class circle fractal](http://p5ide.herokuapp.com/editor#?sketch=568d52dbf60b940300d5f27a)
+* [In class flower function example](http://p5ide.herokuapp.com/editor#?sketch=568d4ec5f60b940300d5f24d)
+* [In class conditionals and motion example](http://p5ide.herokuapp.com/editor#?sketch=568d4449f60b940300d5f20c)
+
 ## Coding
 1. Create a p5.js sketch that involves interaction with conditionals and/or functions.  You can use one of the ideas below or invent your own assignment.
   - As an exercise, try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/03_interaction/GUI).  This is something of a silly exercise because as we briefly saw in class we can get all these interface elements for free with HTML. Still this is an opportunity to practice conditional statements and well as invent new GUI elements beyond buttons, sliders, rollovers, etc.
