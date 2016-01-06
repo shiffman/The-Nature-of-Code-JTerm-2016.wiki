@@ -47,3 +47,4 @@
 * David: [Transmission] (http://p5ide.herokuapp.com/view/568cf6dcf60b940300d5f1bb), [TriangleAboutAnAxis] (http://p5ide.herokuapp.com/view/568ce62af60b940300d5f192), [TriangleTrail] (http://p5ide.herokuapp.com/view/568cec47f60b940300d5f194)
 * Shantanu: [Alderaan's Last Moments] (http://p5ide.herokuapp.com/view/568cf0a6f60b940300d5f1ad), [Sheet Music Generation] (http://p5ide.herokuapp.com/view/568cee76f60b940300d5f1ab), [Blog post] (http://sb5455.nyuad.im/blog/2016/01/06/first-steps/)
 * Jin: [Pattern] (http://p5ide.herokuapp.com/view/568be1ab5440b10300c2bffb), [Bizzare Painting] (http://p5ide.herokuapp.com/view/568bfe7f5440b10300c2c0c0), [Blog Post] (http://js8544.nyuad.im/blog/2016/01/06/first-attempts/)
+* Himal: [Clock] (http://p5ide.herokuapp.com/view/568bedd65440b10300c2c039), [Snow Flakes] (http://p5ide.herokuapp.com/view/568cfd3af60b940300d5f1bd), [Blog Post] (http://hs2973.nyuad.im/blog/2016/01/04/assignment-1-simulating-snow-flakes)
