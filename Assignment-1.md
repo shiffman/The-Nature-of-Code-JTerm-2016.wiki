@@ -49,5 +49,4 @@
 * Jin: [Pattern] (http://p5ide.herokuapp.com/view/568be1ab5440b10300c2bffb), [Bizzare Painting] (http://p5ide.herokuapp.com/view/568bfe7f5440b10300c2c0c0), [Blog Post] (http://js8544.nyuad.im/blog/2016/01/06/first-attempts/)
 * Himal: [Clock] (http://p5ide.herokuapp.com/view/568bedd65440b10300c2c039), [Snow Flakes] (http://p5ide.herokuapp.com/view/568cfd3af60b940300d5f1bd), [Blog Post] (http://hs2973.nyuad.im/blog/2016/01/04/assignment-1-simulating-snow-flakes)
 * Gene: [Shape City] (http://p5ide.herokuapp.com/view/568c5c8f2fc10703003b5640), [Cloudy Day] (http://p5ide.herokuapp.com/view/568d025ef60b940300d5f1ce), [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/06/assignment-1-strange-shapes/)
-*Chandan: [my animation] (http://p5ide.herokuapp.com/editor#?sketch=568c83be1a51ac03004681a6)
-(http://ckm303.nyuad.im/blog/wp-admin/post.php?post=4&action=edit) [Blog post]
+* Chandan: [my animation] (http://p5ide.herokuapp.com/editor#?sketch=568c83be1a51ac03004681a6), [Blog post] (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=4&action=edit) 
