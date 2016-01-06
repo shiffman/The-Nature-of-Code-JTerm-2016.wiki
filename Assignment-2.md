@@ -35,4 +35,16 @@
 * your question
 
 ### Sketch and blog links
-* your links
+* Aadi: 
+* Rami:
+* Lucas:
+* Tarmo: 
+* Christos:
+* Tanya: 
+* Mounir: 
+* David: 
+* Shantanu: 
+* Jin: 
+* Himal:
+* Gene: 
+* Chandan:
