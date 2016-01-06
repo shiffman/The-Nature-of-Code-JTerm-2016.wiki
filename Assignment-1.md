@@ -46,3 +46,4 @@
 * Mounir: [Alien] (http://p5ide.herokuapp.com/view/568bf9855440b10300c2c065), [SETI] (http://p5ide.herokuapp.com/view/568cbdcef60b940300d5f181), [Blog Post Pending]
 * David: [Transmission] (http://p5ide.herokuapp.com/view/568cf6dcf60b940300d5f1bb), [TriangleAboutAnAxis] (http://p5ide.herokuapp.com/view/568ce62af60b940300d5f192), [TriangleTrail] (http://p5ide.herokuapp.com/view/568cec47f60b940300d5f194)
 * Shantanu: [Alderaan's Last Moments] (http://p5ide.herokuapp.com/view/568cf0a6f60b940300d5f1ad), [Sheet Music Generation] (http://p5ide.herokuapp.com/view/568cee76f60b940300d5f1ab), [Blog post] (http://sb5455.nyuad.im/blog/2016/01/06/first-steps/)
+* Jin: [Pattern] (http://p5ide.herokuapp.com/view/568be1ab5440b10300c2bffb), [Bizzare Painting] (http://p5ide.herokuapp.com/view/568bfe7f5440b10300c2c0c0), [Blog Post] (http://js8544.nyuad.im/blog/2016/01/06/first-attempts/)
