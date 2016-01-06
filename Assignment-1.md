@@ -31,7 +31,7 @@
 2. Add a link to your sketch(es) running online and your blog post(s) below.  I assume most of you will use the web editor, however, if you choose to develop your sketch in a different way you'll need to manually upload your code ([tutorial](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)).  To do this with your nyuad.im server you'll need a password, e-mail me if you would like one!
 
 ### Questions
-* your question here
+* Tanya- Hello Professor, I tried to use the embed link from the p5 editor into my Blog Post but somehow, it doesn't work. I followed the exact same procedure you showed us in class today. Can we please go over it again tomorrow? Thanks. 
 
 ### Add Link Your Homework
 * Dan: [My static thing](link from web editor share), [my animated one](http://p5ide.herokuapp.com/view/568bfff45440b10300c2c0c5), [blog post](http://dts204.nyuad.im/blog/2016/01/04/this-is-my-first-homework/)
