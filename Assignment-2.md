@@ -44,7 +44,7 @@
 * Mounir: [SETI2](http://p5ide.herokuapp.com/view/568e01f72becba03000a8a02) with multiple aliens and a background.
 * David: 
 * Shantanu: [Line Spiral] (http://p5ide.herokuapp.com/view/568e47522becba03000a8a36), [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/07/assignment-2-recursion/)
-* Jin: 
+* Jin: [Random Movement] (http://p5ide.herokuapp.com/view/568d0947f60b940300d5f1d7), [Blog Post] (http://js8544.nyuad.im/blog/2016/01/07/second-assignment/)
 * Himal: [Bouncing Balls] (http://p5ide.herokuapp.com/view/568e59672becba03000a8a4b)
 * Gene: 
 * Chandan: [My animation](http://p5ide.herokuapp.com/editor#?sketch=568e3b4e2becba03000a8a2d), [Blog post]    (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=7&action=edit)
