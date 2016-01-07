@@ -1,5 +1,68 @@
-## Assignment coming soon!
+## Reading
+1. Chapter 10: Getting Started with p5.js
+2. [Transformations tutorial by Gene Kogan](http://www.genekogan.com/code/p5js-transformations/)
 
-## Links from in class today
-* [transformations example](http://p5ide.herokuapp.com/editor#?sketch=568e90772becba03000a8b05)
-* [simple harmonic motion example](http://p5ide.herokuapp.com/editor#?sketch=568e88e02becba03000a8a90)
+## Videos
+   * [Youtube Video Lessons](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA). 
+      * [2.3: JS objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&index=7&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+      * [6.4: Object "constructor" function](https://www.youtube.com/watch?v=F3GeM_KrGjI&index=23&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+      * [6.7: Clicking on objects](https://www.youtube.com/watch?v=DEHsr4XicN8&index=26&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+      * [6.9: Object communication part 1](https://www.youtube.com/watch?v=uAfw-ko3kB8&index=28&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
+      * [6.10: Object communication part 2](https://www.youtube.com/watch?v=GY-c2HO2liA&index=29&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+
+## Example Code
+* In class examples
+  * [Transformations example](http://p5ide.herokuapp.com/editor#?sketch=568e90772becba03000a8b05)
+  * [Simple harmonic motion example](http://p5ide.herokuapp.com/editor#?sketch=568e88e02becba03000a8a90)
+  * [Bouncer1: no object](http://p5ide.herokuapp.com/editor#?sketch=568e9c592becba03000a8b60)
+  * [Bouncer2: object literal](http://p5ide.herokuapp.com/editor#?sketch=568e9d0b2becba03000a8b80)
+  * [Bouncer3: with constructor function](http://p5ide.herokuapp.com/editor#?sketch=568ea59d2becba03000a8bf4)
+* More examples
+  * [All code from the video tutorials](https://github.com/shiffman/Video-Lesson-Materials/tree/master/code_p5.js)
+  * [Example code from GSWP5 book](https://github.com/lmccart/gswp5.js-code)
+  * [Object examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/05_objects)
+
+## Coding
+1. Design a sketch in an object-oriented fashion.  Try to eliminate code from `setup()` and `draw()`) except for the core requirements (`createCanvas()`, `background()`, etc.) and calls to objects.  Your object can be anything but one thing you might consider is building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc.  For this first step, you would create a single `Particle` object or maybe two on the screen using separate variables.  Here are some steps you can follow: (don't need to do all of them!)
+   1. Make a sketch with a single shape moving around the screen.
+   2. Group the variables together in an object literal.
+   3. Put one or more functions (don't forget to refer to those variables with `this`!)
+   4. Move the code for making the object into a constructor function.   
+   5. See if you can make two objects from the constructor function. How can they be different?
+2. In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple1.chop();
+  apple2.chop();
+
+  // Another object
+  orange.peel();
+}
+```
+## Blog post
+1. Document the process of creating your homework in a blog post.  What were you inspired by? What pitfalls did you run into?  What could you not figure out how to do?  What are your next steps?
+2. If you are embedding code, consider using [a github gist](http://gist.github.com).
+3. Consider incorporating more media into your blog posts, links to things that inspire you, images, embedded videos, etc.
+4. Contribute any questions below.
+
+### Questions
+* your question
+
+### Sketch and blog links
+* Aadi: 
+* Rami: 
+* Lucas: 
+* Tarmo:
+* Christos:
+* Tanya: 
+* Mounir:
+* David:
+* Shantanu: 
+* Jin: 
+* Himal: 
+* Gene:
+* Chandan:
