@@ -45,6 +45,6 @@
 * David: 
 * Shantanu: [Line Spiral] (http://p5ide.herokuapp.com/view/568e47522becba03000a8a36), [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/07/assignment-2-recursion/)
 * Jin: 
-* Himal:
+* Himal: [Bouncing Balls] (http://p5ide.herokuapp.com/view/568e59672becba03000a8a4b), [Blog Post Pending]
 * Gene: 
 * Chandan: [My animation](http://p5ide.herokuapp.com/editor#?sketch=568e3b4e2becba03000a8a2d), [Blog post]    (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=7&action=edit)
