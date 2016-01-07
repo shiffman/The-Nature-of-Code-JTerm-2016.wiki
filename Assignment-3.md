@@ -35,12 +35,14 @@
 function draw() {
   background(0);
   
-  // A single object
+  // Two objects of the same type
   apple1.chop();
   apple2.chop();
 
-  // Another object
+  // Another object of a different type
   orange.peel();
+
+  // etc.
 }
 ```
 ## Blog post
