@@ -57,7 +57,7 @@ function draw() {
 ## Sketch and blog links
 * Aadi: 
 * Rami: 
-* Lucas: 
+* Lucas: [Solar System](http://p5ide.herokuapp.com/view/568edeaa2becba03000a8c25)
 * Tarmo:
 * Christos:
 * Tanya: 
