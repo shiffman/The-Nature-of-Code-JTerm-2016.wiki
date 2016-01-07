@@ -35,7 +35,7 @@
 * your question
 
 ### Sketch and blog links
-* Aadi: [Weird Flowers] (http://p5ide.herokuapp.com/view/568dc6182becba03000a89e7) [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/07/homework-2/)
+* Aadi: [Weird Flowers] (http://p5ide.herokuapp.com/view/568dc6182becba03000a89e7), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/07/homework-2/)
 * Rami:
 * Lucas:
 * Tarmo: 
