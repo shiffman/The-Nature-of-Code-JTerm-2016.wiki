@@ -7,7 +7,7 @@
       * [2.3: JS objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&index=7&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
       * [6.4: Object "constructor" function](https://www.youtube.com/watch?v=F3GeM_KrGjI&index=23&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
       * [6.7: Clicking on objects](https://www.youtube.com/watch?v=DEHsr4XicN8&index=26&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-      * [6.9: Object communication part 1](https://www.youtube.com/watch?v=uAfw-ko3kB8&index=28&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
+      * [6.9: Object communication part 1](https://www.youtube.com/watch?v=uAfw-ko3kB8&index=28&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
       * [6.10: Object communication part 2](https://www.youtube.com/watch?v=GY-c2HO2liA&index=29&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
 ## Example Code
