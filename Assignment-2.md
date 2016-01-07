@@ -43,7 +43,7 @@
 * Tanya: [Clouds] (http://p5ide.herokuapp.com/editor#?sketch=568e32ac2becba03000a8a28)
 * Mounir: [SETI2](http://p5ide.herokuapp.com/view/568e01f72becba03000a8a02) with multiple aliens and a background.
 * David: 
-* Shantanu: [Line Spiral] (http://p5ide.herokuapp.com/view/568e47522becba03000a8a36)
+* Shantanu: [Line Spiral] (http://p5ide.herokuapp.com/view/568e47522becba03000a8a36), [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/07/assignment-2-recursion/)
 * Jin: 
 * Himal:
 * Gene: 
