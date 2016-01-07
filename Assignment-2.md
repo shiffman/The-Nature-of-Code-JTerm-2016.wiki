@@ -41,7 +41,7 @@
 * Tarmo: [Fingerprint scanner] (http://p5ide.herokuapp.com/view/568d918bf60b940300d5f2e4), [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/07/homework-2-blog-post/)
 * Christos:[FingerSpeed](http://p5ide.herokuapp.com/view/568dc61c2becba03000a89e8) , [Blog Post](http://cz930.nyuad.im/blog/2016/01/07/part-ii-fingerspeed/)
 * Tanya: [Clouds] (http://p5ide.herokuapp.com/editor#?sketch=568e32ac2becba03000a8a28)
-* Mounir: [SETI2](http://p5ide.herokuapp.com/view/568e01f72becba03000a8a02) with multiple aliens and a background.
+* Mounir: [SETI2](http://p5ide.herokuapp.com/view/568e01f72becba03000a8a02) with multiple aliens and a background, [Blog Post] (http://mke255.nyuad.im/blog/2016/01/07/second-contact/)
 * David: [ChromaTreeFractal] (https://gist.github.com/davehcker/51899ffd16ddcbc6a49f)
 * Shantanu: [Line Spiral] (http://p5ide.herokuapp.com/view/568e47522becba03000a8a36), [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/07/assignment-2-recursion/)
 * Jin: [Random Movement] (http://p5ide.herokuapp.com/view/568d0947f60b940300d5f1d7), [Blog Post] (http://js8544.nyuad.im/blog/2016/01/07/second-assignment/)
