@@ -1,4 +1,4 @@
-### Sketch and blog links
+## Sketch and blog links
 * Aadi: 
 * Rami: 
 * Lucas: 
