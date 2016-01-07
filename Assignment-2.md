@@ -47,4 +47,5 @@
 * Jin: 
 * Himal:
 * Gene: 
-* Chandan:
+* Chandan: [My animation] (http://p5ide.herokuapp.com/editor#?sketch=568e3b4e2becba03000a8a2d), [Blog post]
+(http://ckm303.nyuad.im/blog/wp-admin/post.php?post=7&action=edit]
