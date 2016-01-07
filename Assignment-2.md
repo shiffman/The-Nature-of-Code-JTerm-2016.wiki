@@ -37,7 +37,7 @@
 ### Sketch and blog links
 * Aadi: [Weird Flowers] (http://p5ide.herokuapp.com/view/568dc6182becba03000a89e7), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/07/homework-2/)
 * Rami:
-* Lucas:
+* Lucas: [Creation Button](http://p5ide.herokuapp.com/view/568d8b72f60b940300d5f2d6), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/07/conditions-functions-recursions/)
 * Tarmo: 
 * Christos:[FingerSpeed](http://p5ide.herokuapp.com/view/568dc61c2becba03000a89e8) , [Blog Post](http://cz930.nyuad.im/blog/2016/01/07/part-ii-fingerspeed/)
 * Tanya: 
