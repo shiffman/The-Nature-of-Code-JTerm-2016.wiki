@@ -1,18 +1,3 @@
-## Sketch and blog links
-* Aadi: 
-* Rami: 
-* Lucas: 
-* Tarmo:
-* Christos:
-* Tanya: 
-* Mounir:
-* David:
-* Shantanu: 
-* Jin: 
-* Himal: 
-* Gene:
-* Chandan:
-
 ## Reading
 1. Chapter 10: Getting Started with p5.js
 2. [Transformations tutorial by Gene Kogan](http://www.genekogan.com/code/p5js-transformations/)
@@ -66,3 +51,18 @@ function draw() {
 
 ### Questions
 * your question
+
+## Sketch and blog links
+* Aadi: 
+* Rami: 
+* Lucas: 
+* Tarmo:
+* Christos:
+* Tanya: 
+* Mounir:
+* David:
+* Shantanu: 
+* Jin: 
+* Himal: 
+* Gene:
+* Chandan:
