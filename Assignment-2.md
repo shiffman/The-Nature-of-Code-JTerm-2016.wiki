@@ -39,7 +39,7 @@
 * Rami:
 * Lucas:
 * Tarmo: 
-* Christos:[FingerSpeed](http://p5ide.herokuapp.com/view/568dc61c2becba03000a89e8)[Blog Post](http://cz930.nyuad.im/blog/2016/01/07/part-ii-fingerspeed/)
+* Christos:[FingerSpeed](http://p5ide.herokuapp.com/view/568dc61c2becba03000a89e8) , [Blog Post](http://cz930.nyuad.im/blog/2016/01/07/part-ii-fingerspeed/)
 * Tanya: 
 * Mounir: 
 * David: 
