@@ -41,7 +41,7 @@
 * Tarmo: [Fingerprint scanner] (http://p5ide.herokuapp.com/view/568d918bf60b940300d5f2e4), [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/07/homework-2-blog-post/)
 * Christos:[FingerSpeed](http://p5ide.herokuapp.com/view/568dc61c2becba03000a89e8) , [Blog Post](http://cz930.nyuad.im/blog/2016/01/07/part-ii-fingerspeed/)
 * Tanya: 
-* Mounir: 
+* Mounir: [SETI2](http://p5ide.herokuapp.com/view/568e01f72becba03000a8a02) with multiple aliens and a background.
 * David: 
 * Shantanu: 
 * Jin: 
