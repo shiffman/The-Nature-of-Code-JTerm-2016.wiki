@@ -63,7 +63,7 @@ function draw() {
 * Tanya: [Red Blood Cells floating through Plasma] (http://p5ide.herokuapp.com/view/568fad742cb2140300c7519c), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/08/assignment-three-a-visual-depiction-of-red-blood-cells-flowing-through-a-plasma-stream/)
 * Mounir: [Fractal Fireworks] (http://p5ide.herokuapp.com/view/568f40535218780300689097)
 * David: [The NYU Flow] (http://p5ide.herokuapp.com/view/568fbe202cb2140300c751b9)
-* Shantanu: [Fireworks] (http://p5ide.herokuapp.com/view/568faa082cb2140300c75185), [Blog Post](http://sb5455.nyuad.im/blog/2016/01/08/assignment-3-boom/)
+* Shantanu: [Fireworks] (http://p5ide.herokuapp.com/view/568fd5242cb2140300c751cb), [Blog Post](http://sb5455.nyuad.im/blog/2016/01/08/assignment-3-boom/)
 * Jin: [Random Pattern] (http://p5ide.herokuapp.com/view/568ef2745218780300689067) [Blog Post](http://js8544.nyuad.im/blog/2016/01/08/keep-working/)
 * Himal: [Bouncing balls with Collisions (Incomplete)] (http://p5ide.herokuapp.com/view/568fb8022cb2140300c751ac)
 * Gene: [Moving Particles] (http://p5ide.herokuapp.com/view/568fb2792cb2140300c751a8), [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/08/assignment-3-particles/)
