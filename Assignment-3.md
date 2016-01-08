@@ -58,7 +58,7 @@ function draw() {
 * Aadi: 
 * Rami: 
 * Lucas: [Solar System](http://p5ide.herokuapp.com/view/568edeaa2becba03000a8c25), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/07/constructing-the-solar-system/)
-* Tarmo:
+* Tarmo: [Snowfall] (http://p5ide.herokuapp.com/editor#?sketch=568ecae92becba03000a8c1a) [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/08/homework-4-blog-post/)
 * Christos: [Super Nova] (http://p5ide.herokuapp.com/view/568f19d9521878030068908d), 
 * Tanya: 
 * Mounir:
