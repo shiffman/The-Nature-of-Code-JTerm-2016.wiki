@@ -67,4 +67,4 @@ function draw() {
 * Jin: [Random Pattern] (http://p5ide.herokuapp.com/view/568ef2745218780300689067) [Blog Post](http://js8544.nyuad.im/blog/2016/01/08/keep-working/)
 * Himal: [Bouncing balls with Collisions (Incomplete)] (http://p5ide.herokuapp.com/view/568fb8022cb2140300c751ac)
 * Gene: [Moving Particles] (http://p5ide.herokuapp.com/view/568fb2792cb2140300c751a8), [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/08/assignment-3-particles/)
-* Chandan:[My animation] (http://p5ide.herokuapp.com/editor#), [Blog Post]                 (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=9&action=edit)
+* Chandan:[My animation] (http://p5ide.herokuapp.com/editor#?sketch=568f8e6f2cb2140300c7516b), [Blog Post]                 (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=9&action=edit)
