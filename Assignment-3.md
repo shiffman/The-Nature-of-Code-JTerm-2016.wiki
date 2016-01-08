@@ -61,7 +61,7 @@ function draw() {
 * Tarmo: [Snowfall] (http://p5ide.herokuapp.com/view/568ecae92becba03000a8c1a) [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/08/homework-4-blog-post/)
 * Christos: [Super Nova] (http://p5ide.herokuapp.com/view/568f19d9521878030068908d), [Blog Post] (http://cz930.nyuad.im/blog/2016/01/08/part-iii-apocalypse/)
 * Tanya: [Red Blood Cells floating through Plasma] (http://p5ide.herokuapp.com/view/568fad742cb2140300c7519c), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/08/assignment-three-a-visual-depiction-of-red-blood-cells-flowing-through-a-plasma-stream/)
-* Mounir: [Fractal Fireworks] (http://p5ide.herokuapp.com/view/568f40535218780300689097)
+* Mounir: [Fractal Fireworks] (http://p5ide.herokuapp.com/view/568f40535218780300689097), [Blog Post] (http://mke255.nyuad.im/blog/2016/01/08/fractal-fireworks/)
 * David: [The NYU Flow] (http://p5ide.herokuapp.com/view/568fbe202cb2140300c751b9)
 * Shantanu: [Fireworks] (http://p5ide.herokuapp.com/view/568fd5242cb2140300c751cb), [Blog Post](http://sb5455.nyuad.im/blog/2016/01/08/assignment-3-boom/)
 * Jin: [Random Pattern] (http://p5ide.herokuapp.com/view/568ef2745218780300689067) [Blog Post](http://js8544.nyuad.im/blog/2016/01/08/keep-working/)
