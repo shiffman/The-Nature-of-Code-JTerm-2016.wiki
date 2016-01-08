@@ -61,7 +61,7 @@ function draw() {
 * Tarmo: [Snowfall] (http://p5ide.herokuapp.com/view/568ecae92becba03000a8c1a) [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/08/homework-4-blog-post/)
 * Christos: [Super Nova] (http://p5ide.herokuapp.com/view/568f19d9521878030068908d), [Blog Post] (http://cz930.nyuad.im/blog/2016/01/08/part-iii-apocalypse/)
 * Tanya: 
-* Mounir:
+* Mounir: [Fractal Fireworks] (http://p5ide.herokuapp.com/view/568f40535218780300689097)
 * David:
 * Shantanu: 
 * Jin: 
