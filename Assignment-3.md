@@ -63,7 +63,7 @@ function draw() {
 * Tanya: 
 * Mounir: [Fractal Fireworks] (http://p5ide.herokuapp.com/view/568f40535218780300689097)
 * David:
-* Shantanu: 
+* Shantanu: [Fireworks] (http://p5ide.herokuapp.com/view/568faa082cb2140300c75185), [Blog Post](http://sb5455.nyuad.im/blog/2016/01/08/assignment-3-boom/)
 * Jin: [Random Pattern] (http://p5ide.herokuapp.com/view/568ef2745218780300689067) [Blog Post](http://js8544.nyuad.im/blog/2016/01/08/keep-working/)
 * Himal: 
 * Gene:
