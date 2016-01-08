@@ -65,6 +65,6 @@ function draw() {
 * David:
 * Shantanu: [Fireworks] (http://p5ide.herokuapp.com/view/568faa082cb2140300c75185), [Blog Post](http://sb5455.nyuad.im/blog/2016/01/08/assignment-3-boom/)
 * Jin: [Random Pattern] (http://p5ide.herokuapp.com/view/568ef2745218780300689067) [Blog Post](http://js8544.nyuad.im/blog/2016/01/08/keep-working/)
-* Himal: 
+* Himal: [Bouncing balls with Collisions (Incomplete)] (http://p5ide.herokuapp.com/view/568fb8022cb2140300c751ac)
 * Gene:
 * Chandan:[My animation] (http://p5ide.herokuapp.com/editor#), [Blog Post]                 (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=9&action=edit)
