@@ -60,7 +60,7 @@ function draw() {
 * Lucas: [Solar System](http://p5ide.herokuapp.com/view/568edeaa2becba03000a8c25), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/07/constructing-the-solar-system/)
 * Tarmo: [Snowfall] (http://p5ide.herokuapp.com/view/568ecae92becba03000a8c1a) [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/08/homework-4-blog-post/)
 * Christos: [Super Nova] (http://p5ide.herokuapp.com/view/568f19d9521878030068908d), [Blog Post] (http://cz930.nyuad.im/blog/2016/01/08/part-iii-apocalypse/)
-* Tanya: [Red Blood Cells floating through Plasma] (http://p5ide.herokuapp.com/editor#?sketch=568fad742cb2140300c7519c), [Blog Post] 
+* Tanya: [Red Blood Cells floating through Plasma] (http://p5ide.herokuapp.com/editor#?sketch=568fad742cb2140300c7519c), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/08/assignment-three-a-visual-depiction-of-red-blood-cells-flowing-through-a-plasma-stream/)
 * Mounir: [Fractal Fireworks] (http://p5ide.herokuapp.com/view/568f40535218780300689097)
 * David:
 * Shantanu: [Fireworks] (http://p5ide.herokuapp.com/view/568faa082cb2140300c75185), [Blog Post](http://sb5455.nyuad.im/blog/2016/01/08/assignment-3-boom/)
