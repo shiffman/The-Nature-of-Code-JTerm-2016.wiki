@@ -64,7 +64,7 @@ function draw() {
 * Mounir: [Fractal Fireworks] (http://p5ide.herokuapp.com/view/568f40535218780300689097)
 * David:
 * Shantanu: 
-* Jin: 
+* Jin: [Random Pattern] (http://p5ide.herokuapp.com/view/568ef2745218780300689067) [Blog Post](http://js8544.nyuad.im/blog/2016/01/08/keep-working/)
 * Himal: 
 * Gene:
 * Chandan:[My animation] (http://p5ide.herokuapp.com/editor#), [Blog Post]                 (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=9&action=edit)
