@@ -15,9 +15,9 @@
   * [Bouncer array 1](http://p5ide.herokuapp.com/editor#?sketch=568fe6e22cb2140300c75215)
   * [Bouncer array 2](http://p5ide.herokuapp.com/editor#?sketch=568fe78d2cb2140300c7521b)
   * [Bouncer array 3](http://p5ide.herokuapp.com/editor#?sketch=568fe8e12cb2140300c75228) -- adding objects with `push()` and deleting with `splice()`.
-  * [Video Lesson Examples](https://github.com/shiffman/Video-Lesson-Materials/tree/master/code_p5.js)
-  * [More array examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/06_arrays)
-  * [All Getting Started Code](https://github.com/lmccart/gswp5.js-code)
+* [Video Lesson Examples](https://github.com/shiffman/Video-Lesson-Materials/tree/master/code_p5.js)
+* [More array examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/06_arrays)
+* [All Getting Started Code](https://github.com/lmccart/gswp5.js-code)
   
 
 ## Coding
