@@ -19,8 +19,10 @@
 * [More array examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/06_arrays)
 * [All Getting Started Code](https://github.com/lmccart/gswp5.js-code)
   
-
 ## Coding
+Using arrays, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  [Here is an example you can use as a model](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/06_arrays/00_particle_array).  You should probably stop here, but here are some additional (more difficult) possibilities.
+  - Experiment with the resizable nature of arrays.  Can you add objects one at a time?  Remove them after a certain amount of time or when they leave the screen?  Can objects from an array trigger the birth of other objects? [See this example](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/06_arrays/02_click_and_add_objects).
+  - Create an object that stores the history of its own path.  This might be a drawing program where you keep a history of mouse locations in an array or a shape that moves around the screen autonomously and draws its own trail.  Can you have an array of these objects (each of which stores its own array?). [Example 1](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/examples/06_arrays//03_history_points) [Example 2](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/examples/06_arrays/04_history_points_clickandadd).
 
 ## Blog post
 
