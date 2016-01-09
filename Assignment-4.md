@@ -27,7 +27,14 @@ Using arrays, write a program that creates multiple instances of an object (feel
 Please note you do not at all need to follow the above at all.  You can design your own creative assignment, and building off of a previous sketch you made too is ok.  If you are struggling for an idea you might think about (a) making a simple game, (b) [creating a clock](http://cmuems.com/2015c/deliverables/deliverables-04/#simple-clock), (c) building a painting system, (d) [creating a Villager System](http://cmuems.com/2015c/deliverables/deliverables-07/#village-a), (d) generating a pattern using perlin noise, fibonacci sequence, fractal recursion or anything else we discussed in class.  (Note the links are from Golan Levin's [CMU course](http://cmuems.com/2015c/) which has many great examples and references.
 
 ## Blog post
+1. Document the process of creating your sketch for this assignment.
+2. Write your thoughts / reactions to the Museum of Math and AMNH visits.  Some questions to consider (AMNH questions to come), you do not need to answer all of them.
+   * How did the museum use interactivity effectively to demonstrate concepts from mathematics?
+   * What did you find useful (or not useful) about the paper exercise generating spirals and fractals.  How does this "by hand" process compare to writing code to generate patterns.
+   * If you were to submit a proposal for an exhibit you'd like to design at the museum, what would it be?  How might you go about writing a p5 sketch to demonstrate your idea?
 
 ## Questions
+* add your questions here
 
 ## Sketch and blog links
+* add your sketch and blog links here
