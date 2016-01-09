@@ -28,10 +28,11 @@ Please note you do not at all need to follow the above at all.  You can design y
 
 ## Blog post
 1. Document the process of creating your sketch for this assignment.
-2. Write your thoughts / reactions to the Museum of Math and AMNH visits.  Some questions to consider (AMNH questions to come), you do not need to answer all of them.
+2. Write your thoughts / reactions to the Museum of Math visit.  Some questions to consider, you do not need to answer all of them.
    * How did the museum use interactivity effectively to demonstrate concepts from mathematics?
    * What did you find useful (or not useful) about the paper exercise generating spirals and fractals.  How does this "by hand" process compare to writing code to generate patterns.
    * If you were to submit a proposal for an exhibit you'd like to design at the museum, what would it be?  How might you go about writing a p5 sketch to demonstrate your idea?
+3. Questions about AMNH to come.
 
 ## Questions
 * add your questions here
