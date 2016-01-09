@@ -1,4 +1,4 @@
-** This assignment is due, Tuesday Jan 13**
+**This assignment is due, Tuesday Jan 13**
 
 ## Reading
 1. Chapter 11: Getting Started with p5.js
