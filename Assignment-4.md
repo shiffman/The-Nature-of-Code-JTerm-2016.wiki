@@ -1,3 +1,5 @@
+** This assignment is due, Tuesday Jan 13**
+
 ## Reading
 1. Chapter 11: Getting Started with p5.js
 2. [Array tutorial from Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript#Arrays)
