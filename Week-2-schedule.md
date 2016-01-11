@@ -1,11 +1,11 @@
-### Tues, Jan 12
+### Mon, Jan 11
  - Meet at 1pm to go to [AMNH](http://www.amnh.org/) for tour and planetarium from 2:00-4:00pm, time to explore 4-5:45pm.
 
-### Wed, Jan 13
+### Tues, Jan 12
  - Meet at 11am to go to [Second Story](http://secondstory.com/) for a tour starting at 12:00pm
  - Regular class will be from 3-4:30pm
 
-### Tues, Jan 12
+### Wed, Jan 13
   - Meet at 10am to go to [Rockwell Labs](http://www.rockwellgroup.com/search/LAB) for a tour starting at 11:00am
   - Regular class will be from 2-3:30pm
 
