@@ -53,7 +53,7 @@ Please note you do not at all need to follow the above at all.  You can design y
 * Rami: [Eggs game] (http://rha257.nyuad.im), [Blog post] (http://rha257.nyuad.im/blog/index.php/2016/01/12/homework-4/)
 * Tarmo: [Yo-yo clock] (http://p5ide.herokuapp.com/view/56947538aa58460300806238) [Blog post] (http://tk1578.nyuad.im/blog/2016/01/12/homework-5-two-museums-visiting-blog-post/)
 * Tanya: [Cells moving through a Vein] (http://p5ide.herokuapp.com/view/5694cf862aa700030005299c)
-* Shantanu: [Interactive musical spheres (doesn't work correctly yet)] (http://p5ide.herokuapp.com/view/569507892aa70003000529c1)
+* Shantanu: [Music of the Spheres (works better in desktop editor)] (http://p5ide.herokuapp.com/view/569559d92aa70003000529e5)
 * Jin: [Interactive Painting](http://p5ide.herokuapp.com/view/569500f62aa70003000529b1) [Blog Post](http://js8544.nyuad.im/blog/2016/01/12/homework-4/)
 * Himal: [Museum of Math - String Loops](http://p5ide.herokuapp.com/view/569502872aa70003000529b5), [Blog Post](http://hs2973.nyuad.im/blog/2016/01/12/assignment-4-museum-of-maths-string-loop/)
 * Gene: [Microbiomes] (p5ide.herokuapp.com/view/569502142aa70003000529b4.), [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/12/assignment-4-microbiomes/)
