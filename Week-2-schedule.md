@@ -8,7 +8,6 @@
 ### Wed, Jan 13
   - Regular class 10-12:30pm
   - Meet at 1:30pm to go to [Rockwell Labs](http://www.rockwellgroup.com/search/LAB) for a tour starting at 2pm
-  - Regular class will be from 2-3:30pm
 
 ### Thurs, Jan 14
  -  Regular class from 11:15 am - 2:15 pm. I am working on planning for lunch in class with presentations by ITP students.
