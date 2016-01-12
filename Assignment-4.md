@@ -41,3 +41,4 @@ Please note you do not at all need to follow the above at all.  You can design y
 
 ## Sketch and blog links
 * David [KComplete] (http://p5ide.herokuapp.com/view/5693cc12aa5846030080615f)
+* Lucas [Solar System Clicker](http://p5ide.herokuapp.com/view/568fe6ec2cb2140300c75217)
