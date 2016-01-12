@@ -36,10 +36,10 @@ Please note you do not at all need to follow the above at all.  You can design y
    * If you were to submit a proposal for an exhibit you'd like to design at the museum, what would it be?  How might you go about writing a p5 sketch to demonstrate your idea?
 2. Write your thoughts / reactions to the Museum of Math visit.  Some questions to consider, you do not need to answer all of them.
    * Did you find the use of interactivity effective in the Secret World Inside You exhibit?  Were there aspects of the interaction design that you found confusing or unintuitive?  
-   * Propose an interactive exhibit for the museum?  If you had a chance to look at the main exhibition halls consider what you might like to build to augment the dioramas?
+   * Propose an interactive exhibit for anywhere in the museum.  If you had a chance to look at the main exhibition halls consider what you might like to build to augment one of the existing exhibitions.
    * What was your favorite / least favorite part of the museum? 
    * Was the exhibition department what you expected?  Was there anything that surprised you?
-   * Write some impressions about the planetarium show.  If you could design real-time software to run in the planetarium, what would you build?
+   * Write some impressions about the planetarium show.  If you could design real-time software to run in the planetarium, what would you build?  How could a planetarium show be interactive?
 
 ## Questions
 * add your questions here
