@@ -50,7 +50,7 @@ Please note you do not at all need to follow the above at all.  You can design y
 * Christos - [Time Travel] (http://p5ide.herokuapp.com/view/569468d1aa58460300806225)
 * Mounir: [Trees] (http://p5ide.herokuapp.com/view/56945a39aa58460300806214)
 * Aadi: [Chess (Simple King)] (http://p5ide.herokuapp.com/view/56946f1baa5846030080622e)
-* Rami:
+* Rami: [Eggs game] (rha257.nyuad.im), [Blog post] (http://rha257.nyuad.im/blog/index.php/2016/01/12/homework-4/)
 * Tarmo: 
 * Tanya: 
 * Shantanu: 
