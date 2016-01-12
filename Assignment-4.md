@@ -57,4 +57,4 @@ Please note you do not at all need to follow the above at all.  You can design y
 * Jin: 
 * Himal: 
 * Gene: 
-* Chandan:[Robot] (http://p5ide.herokuapp.com/editor#?sketch=5693d3f3aa58460300806172), [moving joints] (http://p5ide.herokuapp.com/editor#?sketch=5693bd3daa5846030080612b), [Blog post] (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=12&action=edit)
+* Chandan:[moving joints] (http://p5ide.herokuapp.com/editor#?sketch=5693bd3daa5846030080612b), [Blog post] (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=12&action=edit)
