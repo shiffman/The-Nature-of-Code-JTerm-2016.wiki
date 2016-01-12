@@ -56,5 +56,5 @@ Please note you do not at all need to follow the above at all.  You can design y
 * Shantanu: [Interactive musical spheres (doesn't work correctly yet)] (http://p5ide.herokuapp.com/view/569507892aa70003000529c1)
 * Jin: [Interactive Painting](http://p5ide.herokuapp.com/view/569500f62aa70003000529b1) [Blog Post](http://js8544.nyuad.im/blog/2016/01/12/homework-4/)
 * Himal: [Museum of Math - String Loops](http://p5ide.herokuapp.com/view/569502872aa70003000529b5), [Blog Post](http://hs2973.nyuad.im/blog/2016/01/12/assignment-4-museum-of-maths-string-loop/)
-* Gene: 
+* Gene: [Microbiomes] (p5ide.herokuapp.com/view/569502142aa70003000529b4.), [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/12/assignment-4-microbiomes/)
 * Chandan:[moving joints] (http://p5ide.herokuapp.com/editor#?sketch=5693bd3daa5846030080612b), [Blog post] (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=12&action=edit)
