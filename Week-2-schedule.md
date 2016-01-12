@@ -6,7 +6,8 @@
  - Regular class will be from 3-4:30pm
 
 ### Wed, Jan 13
-  - Meet at 10am to go to [Rockwell Labs](http://www.rockwellgroup.com/search/LAB) for a tour starting at 11:00am
+  - Regular class 10-12:30pm
+  - Meet at 1:30pm to go to [Rockwell Labs](http://www.rockwellgroup.com/search/LAB) for a tour starting at 2pm
   - Regular class will be from 2-3:30pm
 
 ### Thurs, Jan 14
