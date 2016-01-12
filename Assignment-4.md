@@ -51,7 +51,7 @@ Please note you do not at all need to follow the above at all.  You can design y
 * Mounir: [Trees] (http://p5ide.herokuapp.com/view/56945a39aa58460300806214)
 * Aadi: [Chess (Simple King)] (http://p5ide.herokuapp.com/view/56946f1baa5846030080622e), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/12/homework-4/)
 * Rami: [Eggs game] (http://rha257.nyuad.im), [Blog post] (http://rha257.nyuad.im/blog/index.php/2016/01/12/homework-4/)
-* Tarmo: 
+* Tarmo: [Yo-yo clock] (http://p5ide.herokuapp.com/view/56947538aa58460300806238) [Blog post] (http://tk1578.nyuad.im/blog/2016/01/12/homework-5-two-museums-visiting-blog-post/)
 * Tanya: 
 * Shantanu: 
 * Jin: 
