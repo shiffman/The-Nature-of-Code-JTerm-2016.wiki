@@ -11,7 +11,8 @@
 * [In class examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/raw/master/07_video_sound/inclass_tues_jan12.zip)
 * [All video and sound examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/raw/master/07_video_sound/07_video_sound.zip)
 * [All Getting Started Code](https://github.com/lmccart/gswp5.js-code)
- 
+* [Additional examples for homework ideas](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/raw/master/07_video_sound/homework_templates.zip)
+
 ## Coding
 Develop a sketch that uses images and pixels.  
    - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.  Here are some model examples: [Pointillism](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/01_Pointillism), [Painters](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/02_Painters), [Brightness Mirror](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/03_BrightnessMirror), [Scribbler](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/04_ScribblerMirror).
