@@ -12,6 +12,9 @@ Fernanda B. Viégas and Martin Wattenberg
 * [Working with data and APIs](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
 
 ## Example Code
+* [DOM example from in class](http://p5ide.herokuapp.com/editor#?sketch=56967bb200307203006922b6)
+* [Space API example from in class](http://p5ide.herokuapp.com/editor#?sketch=5696821600307203006922e6)
+* [Weather API example from in class](http://p5ide.herokuapp.com/editor#?sketch=5696838b0030720300692301)
 * [All Getting Started Code](https://github.com/lmccart/gswp5.js-code)
 * [Code from tutorial videos](https://github.com/shiffman/Video-Lesson-Materials/tree/master/code_p5.js)
 * [Data examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/raw/master/08_data/08_data.zip)
