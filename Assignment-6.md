@@ -4,6 +4,8 @@
 * [Beyond the canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
 - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+* [Artistic Data Visualization: Beyond Visual Analytics by
+Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovis.pdf)
 
 ## Videos
 * [HTML, CSS, and DOM tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
@@ -15,10 +17,9 @@
 * [Data examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/raw/master/08_data/08_data.zip)
 
 ## Coding
-Create a sketch that uses an external data source.  Here are some ideas:
-  - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
-  - Use [weather data](http://openweathermap.org/) to affect elements in a sketch.
-  - Gather data from a google spreadsheet and use in a sketch.
+1. Today's assignment is about working with data.  You are not required to do any programming for this assignment and can instead research and document a data source. Your assignment should include a blog post whether you create a javascript sketch or not. 
+  * Find a data source that interests you.  Does it have what you need?  What format is it in?  Do you know how to access it?  What are some ideas you have for visualizing it?  What story do you want to tell?
+  * Try getting JSON into a p5.js sketch.  You can use [any of the examples as a model](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/08_data/).  [Here is a list of possible data sources](https://github.com/ITPNYU/ICM-2014/wiki/Data-Links) and some more below.
 
 #### Other APIs that might be interesting
 * [ProgrammableWeb](http://www.programmableweb.com/)
@@ -36,8 +37,11 @@ Create a sketch that uses an external data source.  Here are some ideas:
 * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
 
 ## Blog posts
-* Document your process on the above.  Consider include links to other projects that serve as references, inspiration, or deal with similar ideas as your homework.
-* Write a response to our visit to [Second Story](http://secondstory.com/) and [Rockwell Group](http://www.rockwellgroup.com/index.php). Some questions to consider (you don't need to answer these, just some ideas to get you started):
+* Document your process on the above.  Consider include links to other projects that serve as references, inspiration, or deal with similar ideas as your homework.  Consider the following questions about data visualization.
+  * What makes something a "data visualization"?
+  * What qualities make up good "data visualization"?
+  * To what extent can data visualization be objective?  Should it be objective?  What is the role of the artist or designer in telling a story about or with the data?
+* Write a response to our visit to [Second Story](http://secondstory.com/) and [Rockwell Group](http://www.rockwellgroup.com/index.php) if you haven't already. Some questions to consider (you don't need to answer these, just some ideas to get you started):
    * What was different / similar about these two design firms?
    * What surprised you about the design process?
    * Does the role "creative technologist" mean anything to you?  Is this different than "programmer"?
