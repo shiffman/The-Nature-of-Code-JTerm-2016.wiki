@@ -48,7 +48,7 @@ Please note you do not at all need to follow the above at all.  You can design y
 * David [KComplete] (http://p5ide.herokuapp.com/view/5693cc12aa5846030080615f)
 * Lucas - [Solar System Clicker](http://p5ide.herokuapp.com/view/568fe6ec2cb2140300c75217), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/12/arrays-fibbonacci-and-the-planetarium/)
 * Christos - [Time Travel] (http://p5ide.herokuapp.com/view/569468d1aa58460300806225), [Blog Post I] (http://cz930.nyuad.im/blog/2016/01/12/part-iv-time-travel/), [Blog Post II] (http://cz930.nyuad.im/blog/2016/01/12/part-v-museum-of-math-and-natural-history-visit/)
-* Mounir: [Trees] (http://p5ide.herokuapp.com/view/56945a39aa58460300806214) [, Blog Post] (http://mke255.nyuad.im/blog/2016/01/13/fractal-trees-and-museums/)
+* Mounir: [Trees], (http://p5ide.herokuapp.com/view/56945a39aa58460300806214) [Blog Post] (http://mke255.nyuad.im/blog/2016/01/13/fractal-trees-and-museums/)
 * Aadi: [Chess (Simple King)] (http://p5ide.herokuapp.com/view/56946f1baa5846030080622e), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/12/homework-4/)
 * Rami: [Eggs game] (http://rha257.nyuad.im), [Blog post] (http://rha257.nyuad.im/blog/index.php/2016/01/12/homework-4/)
 * Tarmo: [Yo-yo clock] (http://p5ide.herokuapp.com/view/56947538aa58460300806238) [Blog post] (http://tk1578.nyuad.im/blog/2016/01/12/homework-5-two-museums-visiting-blog-post/)
