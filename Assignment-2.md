@@ -40,7 +40,7 @@
 * Lucas: [Creation Button](http://p5ide.herokuapp.com/view/568d8b72f60b940300d5f2d6), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/07/conditions-functions-recursions/)
 * Tarmo: [Fingerprint scanner] (http://p5ide.herokuapp.com/view/568d918bf60b940300d5f2e4), [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/07/homework-2-blog-post/)
 * Christos:[FingerSpeed](http://p5ide.herokuapp.com/view/568dc61c2becba03000a89e8) , [Blog Post](http://cz930.nyuad.im/blog/2016/01/07/part-ii-fingerspeed/)
-* Tanya: [Clouds] (http://p5ide.herokuapp.com/editor#?sketch=568e32ac2becba03000a8a28)
+* Tanya: [Rainstorm] (http://p5ide.herokuapp.com/view/5696c5b4008b7703009e15eb)
 * Mounir: [SETI2](http://p5ide.herokuapp.com/view/568e01f72becba03000a8a02) with multiple aliens and a background, [Blog Post] (http://mke255.nyuad.im/blog/2016/01/07/second-contact/)
 * David: [ChromaTreeFractal] (https://gist.github.com/davehcker/51899ffd16ddcbc6a49f)
 * Shantanu: [Line Spiral] (http://p5ide.herokuapp.com/view/568e47522becba03000a8a36), [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/07/assignment-2-recursion/)
