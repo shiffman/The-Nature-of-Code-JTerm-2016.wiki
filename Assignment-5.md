@@ -51,7 +51,7 @@ password: you'll have to e-mail me
 * Rami: [Noise detector] (https://p5ide.herokuapp.com/view/5695d42f859314030014f2e4), [Blog Post] (http://rha257.nyuad.im/blog/index.php/2016/01/13/homework-5/)
 * Tarmo: 
 * Tanya:
-* Shantanu:
+* Shantanu:[Mosaic generator](http://sb5455.nyuad.im/curry_mosaic/)
 * Jin: 
 * Himal: [Pixel Video Creator](http://thecodeater.github.io/assignment-5/), [Blog Post](http://hs2973.nyuad.im/blog/2016/01/13/assignment-5-video-pixels/)
 * Gene: 
