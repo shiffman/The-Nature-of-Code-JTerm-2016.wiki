@@ -50,8 +50,8 @@ Today's assignment is about working with data.  If you prefer, you are not requi
 ## Questions
 * add your questions here
 
-## Sketch and blog links
-* David 
+## Sketch, data source and/or blog links
+* David:
 * Lucas:
 * Christos: 
 * Mounir: 
