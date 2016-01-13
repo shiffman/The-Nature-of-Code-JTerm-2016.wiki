@@ -47,7 +47,7 @@ password: you'll have to e-mail me
 * Lucas
 * Christos
 * Mounir: 
-* Aadi: [Abstract Art Maker] (http://aj1566.nyuad.im/abstractArt/), [Guy Fawkes Mask] (http://aj1566.nyuad.im/mask/), [Blog Post]
+* Aadi: [Abstract Art Maker] (http://aj1566.nyuad.im/abstractArt/), [Guy Fawkes Mask] (http://aj1566.nyuad.im/mask/), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/13/homework-5/)
 * Rami:
 * Tarmo: 
 * Tanya:
