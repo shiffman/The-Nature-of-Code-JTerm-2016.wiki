@@ -1,6 +1,6 @@
 ## Reading
-* [Computer Vision for Artists and Designers by Golan Levin](http://www.flong.com/texts/essays/essay_cvad/)
 * Chapter 7 and Chapter 13 from Getting Started with p5.js
+* [Computer Vision for Artists and Designers by Golan Levin](http://www.flong.com/texts/essays/essay_cvad/)
 * [FaceTracker explained](http://makematics.com/research/facetracker/)
 
 ## Videos
