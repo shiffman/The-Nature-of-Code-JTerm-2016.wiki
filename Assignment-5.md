@@ -55,4 +55,4 @@ password: you'll have to e-mail me
 * Jin: [Pointillism](http://js8544.nyuad.im/random_movement_drawing/),[Blog Post](http://js8544.nyuad.im/blog/2016/01/13/assignment-5/)
 * Himal: [Pixel Video Creator](http://thecodeater.github.io/assignment-5/), [Blog Post](http://hs2973.nyuad.im/blog/2016/01/13/assignment-5-video-pixels/)
 * Gene: 
-* Chandan:
+* Chandan:[Blog Post] (http://ckm303.nyuad.im/blog/wp-admin/post.php?post=14&action=edit)
