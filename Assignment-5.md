@@ -2,6 +2,8 @@
 * Chapter 7 and Chapter 13 from Getting Started with p5.js
 * [Computer Vision for Artists and Designers by Golan Levin](http://www.flong.com/texts/essays/essay_cvad/)
 * [FaceTracker explained](http://makematics.com/research/facetracker/)
+- [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+- [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
 
 ## Videos
 * [Images and Pixels](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YB9x6f23CBftiyx0u_5sO9) -- these videos are for Processing and therefore only the concepts apply, the p5.js code is different.
@@ -14,13 +16,15 @@
 * [Additional examples for homework ideas](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/raw/master/07_video_sound/homework_templates.zip)
 
 ## Coding
-Develop a sketch that uses external media -- images, sound, video.  Here are some ideas.  You do not need to do anything this complex just trying to use an image or sound is a-ok.
-- Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.  Here are some model examples: [Pointillism](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/01_Pointillism), [Painters](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/02_Painters), [Brightness Mirror](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/03_BrightnessMirror), [Scribbler](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/04_ScribblerMirror).
+Create a sketch that uses external media (images, sound, video).  Some ideas are:
+- Make something responsive to microphone input.  [Here is a simple example](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/blob/master/07_video_sound/01_sound/example_20_09_mic_input/sketch.js)
+- Create a "photobooth" with augmented snapshots from a camera. 
+- Create a "painting" system that colors pixels according to camera input.  Here are some model examples: [Pointillism](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/01_Pointillism), [Painters](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/02_Painters), [Brightness Mirror](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/03_BrightnessMirror), [Scribbler](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/04_ScribblerMirror).
 - Make a slideshow of images.  Take a look at this [Crossfade Effect](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/05_CrossFade).
 - Use one of the computer vision examples to augment a video image.  Can you put glasses on a face or make Particles come out of a person's mouth, etc.?  You can use this example as a model: [Simple Face Detection](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/06_face_detection_ccv). There are some [other new ones too](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/02_capture) under "clmtracker".
 
 ### Blog posts
-* Document your process on the above.
+* Document your process on the above.  Consider include links to other projects that serve as references, inspiration, or deal with similar ideas as your homework.
 * Write a response to our visit to [Second Story](http://secondstory.com/) and the V&A. Some questions to consider (you don't need to answer these, just some ideas to get you started):
    * What surprised you about their design process?
    * Does the role "creative technologist" mean anything to you?  Is this different than "programmer"?
