@@ -6,8 +6,8 @@
 - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
 ## Videos
-* [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX](HTML, CSS, and DOM tutorials)
-* [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r](Working with data and APIs)
+* [HTML, CSS, and DOM tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* [Working with data and APIs](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
 
 ## Example Code
 * [All Getting Started Code](https://github.com/lmccart/gswp5.js-code)
