@@ -4,8 +4,8 @@
 * [Beyond the canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
 - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
-* [Artistic Data Visualization: Beyond Visual Analytics by
-Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovis.pdf)
+* [Artistic Data Visualization: Beyond Visual Analytics](http://hint.fm/papers/artistic-infovis.pdf),
+Fernanda B. Viégas and Martin Wattenberg
 
 ## Videos
 * [HTML, CSS, and DOM tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
