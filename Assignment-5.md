@@ -44,7 +44,7 @@ password: you'll have to e-mail me
 
 ## Sketch and blog links
 * David 
-* Lucas: [PAC-MAN Chase](http://lf1345.nyuad.im/imageLoading/), [Beat Maker](http://lf1345.nyuad.im/beats/), [Blog Post]()
+* Lucas: [PAC-MAN Chase](http://lf1345.nyuad.im/imageLoading/), [Beat Maker](http://lf1345.nyuad.im/beats/), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/13/ghosts-and-sounds/)
 * Christos
 * Mounir: 
 * Aadi: [Abstract Art Maker] (http://aj1566.nyuad.im/abstractArt/), [Guy Fawkes Mask] (http://aj1566.nyuad.im/mask/), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/13/homework-5/)
