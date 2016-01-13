@@ -23,7 +23,16 @@ Create a sketch that uses external media (images, sound, video).  Some ideas are
 - Make a slideshow of images.  Take a look at this [Crossfade Effect](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/05_CrossFade).
 - Use one of the computer vision examples to augment a video image.  Can you put glasses on a face or make Particles come out of a person's mouth, etc.?  You can use this example as a model: [Simple Face Detection](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/homework_templates/06_face_detection_ccv). There are some [other new ones too](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/07_video_sound/02_capture) under "clmtracker".
 
-### Blog posts
+## Uploading
+* [Tutorial and instructions](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial). Do not worry about this if you cannot get it to work, I'll go over this in class tomorrow.
+```
+host: caroline.dreamhost.com
+user: netid
+password: you'll have to e-mail me
+```
+* Make sure you copy your files into the: `netid.nyuad.im` directory for them to show up on the web.
+
+## Blog posts
 * Document your process on the above.  Consider include links to other projects that serve as references, inspiration, or deal with similar ideas as your homework.
 * Write a response to our visit to [Second Story](http://secondstory.com/) and the V&A. Some questions to consider (you don't need to answer these, just some ideas to get you started):
    * What surprised you about their design process?
