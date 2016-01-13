@@ -16,8 +16,8 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * [Code from tutorial videos](https://github.com/shiffman/Video-Lesson-Materials/tree/master/code_p5.js)
 * [Data examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/raw/master/08_data/08_data.zip)
 
-## Coding
-1. Today's assignment is about working with data.  You are not required to do any programming for this assignment and can instead research and document a data source. Your assignment should include a blog post whether you create a javascript sketch or not. 
+## Data Source
+Today's assignment is about working with data.  If you prefer, you are not required to do the programming for this assignment and can instead research and document a data source on your blog. 
   * Find a data source that interests you.  Does it have what you need?  What format is it in?  Do you know how to access it?  What are some ideas you have for visualizing it?  What story do you want to tell?
   * Try getting JSON into a p5.js sketch.  You can use [any of the examples as a model](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/tree/master/08_data/).  [Here is a list of possible data sources](https://github.com/ITPNYU/ICM-2014/wiki/Data-Links) and some more below.
 
@@ -37,11 +37,11 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
 
 ## Blog posts
-* Document your process on the above.  Consider include links to other projects that serve as references, inspiration, or deal with similar ideas as your homework.  Consider the following questions about data visualization.
+1. Document your process on researching and working with data.  Consider include links to other projects that serve as references, inspiration, or deal with similar ideas as your homework.  Consider the following questions about data visualization.
   * What makes something a "data visualization"?
   * What qualities make up good "data visualization"?
   * To what extent can data visualization be objective?  Should it be objective?  What is the role of the artist or designer in telling a story about or with the data?
-* Write a response to our visit to [Second Story](http://secondstory.com/) and [Rockwell Group](http://www.rockwellgroup.com/index.php) if you haven't already. Some questions to consider (you don't need to answer these, just some ideas to get you started):
+2. Write a response to our visit to [Second Story](http://secondstory.com/) and [Rockwell Group](http://www.rockwellgroup.com/index.php) if you haven't already. Some questions to consider (you don't need to answer these, just some ideas to get you started):
    * What was different / similar about these two design firms?
    * What surprised you about the design process?
    * Does the role "creative technologist" mean anything to you?  Is this different than "programmer"?
