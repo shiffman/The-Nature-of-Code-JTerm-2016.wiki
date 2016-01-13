@@ -53,6 +53,6 @@ password: you'll have to e-mail me
 * Tanya:
 * Shantanu:
 * Jin: 
-* Himal:
+* Himal: [Pixel Video Creator](http://thecodeater.github.io/assignment-5/), [Blog Post](http://hs2973.nyuad.im/blog/2016/01/13/assignment-5-video-pixels/)
 * Gene: 
 * Chandan:
