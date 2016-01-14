@@ -49,7 +49,7 @@ password: you'll have to e-mail me
 * Mounir: [Animal Switcher] (http://mke255.nyuad.im/Assignment5/) (Open in Firefox)
 * Aadi: [Abstract Art Maker] (http://aj1566.nyuad.im/abstractArt/), [Guy Fawkes Mask (Working in Firefox)] (http://aj1566.nyuad.im/mask/), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/13/homework-5/)
 * Rami: [Noise detector] (https://p5ide.herokuapp.com/view/5695d42f859314030014f2e4), [Blog Post] (http://rha257.nyuad.im/blog/index.php/2016/01/13/homework-5/)
-* Tarmo: [Zebras that cant roam freely(not working)] (http://p5ide.herokuapp.com/view/5695a581859314030014f2cc) [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/14/homework-5-blog-post-trip-to-second-story/)
+* Tarmo: [Zebras that cant roam freely(not working)] (http://tk1578.nyuad.im/zebra_test/) [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/14/homework-5-blog-post-trip-to-second-story/)
 * Tanya:
 * Shantanu:[Mosaic generator](http://sb5455.nyuad.im/curry_mosaic/)
 * Jin: [Pointillism](http://js8544.nyuad.im/random_movement_drawing/),[Blog Post](http://js8544.nyuad.im/blog/2016/01/13/assignment-5/)
