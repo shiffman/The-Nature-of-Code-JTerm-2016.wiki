@@ -62,7 +62,7 @@ Today's assignment is about working with data.  If you prefer, you are not requi
 * Rami: [Blog Post], (http://rha257.nyuad.im/blog/?p=26&preview=true)
 * Tarmo: [Stock Quote Financials Search (Data not coming through)] (http://p5ide.herokuapp.com/view/56972caf008b7703009e161e),   [Blog Post](http://tk1578.nyuad.im/blog/2016/01/14/homework-6-and-visiting-rockwell-group/)
 * Tanya:
-* Shantanu: [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/14/apis-and-data/)
+* Shantanu: [Formula 1 results visualization(WIP)](http://p5ide.herokuapp.com/editor#?sketch=5697240b008b7703009e1617), [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/14/apis-and-data/)
 * Jin: 
 * Himal: [Facebook Profile Picture Pixelator] (http://thecodeater.github.io/assignment-6/)
 * Gene
