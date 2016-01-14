@@ -5,6 +5,7 @@
 * [Assignment #4](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Assignment-4)
 * [Assignment #5](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Assignment-5)
 * [Assignment #6](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Assignment-6)
+* [Assignment #7](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Assignment-7)
 
 
 ## Other
