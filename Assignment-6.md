@@ -58,7 +58,7 @@ Today's assignment is about working with data.  If you prefer, you are not requi
 * Lucas:
 * Christos: 
 * Mounir: 
-* Aadi: [Pokemon Search Engine](http://p5ide.herokuapp.com/view/5696f3d1008b7703009e15f8)
+* Aadi: [Pokemon Search Engine](http://p5ide.herokuapp.com/view/5696f3d1008b7703009e15f8), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/14/homework-6/)
 * Rami:
 * Tarmo: 
 * Tanya:
