@@ -56,7 +56,7 @@ Today's assignment is about working with data.  If you prefer, you are not requi
 ## Sketch, data source and/or blog links
 * David:
 * Lucas: [YouTube View Count (API does not pull data yet)](http://p5ide.herokuapp.com/view/569718d7008b7703009e1607), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/14/json-and-youtube/)
-* Christos:[Currency Exchange Rates] (http://p5ide.herokuapp.com/view/56971cb4008b7703009e1615) [Blog Post] (http://cz930.nyuad.im/blog/2016/01/14/part-vi-apis-and-rockwell/)
+* Christos: [Currency Exchange Rates] (http://p5ide.herokuapp.com/view/56971cb4008b7703009e1615), [Blog Post] (http://cz930.nyuad.im/blog/2016/01/14/part-vi-apis-and-rockwell/)
 * Mounir: 
 * Aadi: [Pokemon Search Engine](http://p5ide.herokuapp.com/view/5696f3d1008b7703009e15f8), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/14/homework-6/)
 * Rami:
