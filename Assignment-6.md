@@ -59,7 +59,7 @@ Today's assignment is about working with data.  If you prefer, you are not requi
 * Christos: [Currency Exchange Rates] (http://p5ide.herokuapp.com/view/56971cb4008b7703009e1615), [Blog Post] (http://cz930.nyuad.im/blog/2016/01/14/part-vi-apis-and-rockwell/)
 * Mounir: 
 * Aadi: [Pokemon Search Engine](http://p5ide.herokuapp.com/view/5696f3d1008b7703009e15f8), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/14/homework-6/)
-* Rami: [Blog Post], (http://rha257.nyuad.im/blog/?p=26&preview=true)
+* Rami: [Blog Post](http://rha257.nyuad.im/blog/?p=26)
 * Tarmo: [Stock Quote Financials Search (Data not coming through)] (http://p5ide.herokuapp.com/view/56972caf008b7703009e161e),   [Blog Post](http://tk1578.nyuad.im/blog/2016/01/14/homework-6-and-visiting-rockwell-group/)
 * Tanya:
 * Shantanu: [Formula 1 results visualization(WIP)](http://p5ide.herokuapp.com/editor#?sketch=5697240b008b7703009e1617), [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/14/apis-and-data/)
