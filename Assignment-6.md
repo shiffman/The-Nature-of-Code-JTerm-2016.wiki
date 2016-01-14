@@ -64,6 +64,6 @@ Today's assignment is about working with data.  If you prefer, you are not requi
 * Tanya:
 * Shantanu:
 * Jin: 
-* Himal: 
+* Himal: [Facebook Profile Picture Pixelator] (http://thecodeater.github.io/assignment-6/)
 * Gene
 * Chandan:
