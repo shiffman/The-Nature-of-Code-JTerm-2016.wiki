@@ -43,7 +43,7 @@ password: you'll have to e-mail me
 * add your questions here
 
 ## Sketch and blog links
-* David: [Visualizer] (http://p5ide.herokuapp.com/view/56974042008b7703009e1625)
+* David: [ActiveSoundVisualizer] (http://p5ide.herokuapp.com/view/56974042008b7703009e1625)
 * Lucas: [PAC-MAN Chase](http://lf1345.nyuad.im/imageLoading/), [Beat Maker](http://lf1345.nyuad.im/beats/), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/13/ghosts-and-sounds/)
 * Christos: [Time Travel 2.0] (http://cz930.nyuad.im/image_homework/)
 * Mounir: [Animal Switcher] (http://mke255.nyuad.im/Assignment5/) (Open in Firefox)
