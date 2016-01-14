@@ -1,1 +1,44 @@
-* http://p5ide.herokuapp.com/editor#?sketch=5697d3e9008b7703009e166c
+**This assignment is not due until Tuesday, Jan 19.  However, please note you will also have due that day a final project proposal.  Details to come.**
+
+## Reading
+* Note that all the "nature of code" materials are written with Processing in mind.  However, you can find [p5.js versions of all examples here](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js).
+* [Nature of Code Chapter 1](http://natureofcode.com/book/chapter-1-vectors/)
+* [Nature of Code Chapter 2](http://natureofcode.com/book/chapter-2-forces/)
+* If you want to try looking at a physics engine like box2d or toxiclibs you might consider reading [Chapter 5](http://natureofcode.com/book/chapter-5-physics-libraries/) as well. 
+* Computational Beauty of Nature: Introduction
+* Computational Beauty of Nature: Chapter 16
+
+## Videos
+* [Nature of Code videos](https://www.youtube.com/user/shiffman/playlists?shelf_id=6&sort=dd&view=50) if you prefer this over reading.
+
+## Example Code
+* [In class example](http://p5ide.herokuapp.com/editor#?sketch=56981168a00929030038abc4)
+* [Nature of Code code examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js)
+
+## Coding
+Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are some ideas:
+* Convert something you did previously to using vectors.
+* Simulate motion affecting _only_ the acceleration.   Create a formula for calculating a dynamic acceleration, one that changes over time based on any number of factors.  What happens if you make more than one object with an array?
+* Using forces, simulate a helium-filled balloon floating upward (and bouncing off the top of a window).  Can you add a wind force which changes over time, perhaps according to Perlin noise?
+* Create an example where instead of objects bouncing off the edge of the wall, an invisible force pushes back on the objects to keep them in the window.  Can you weight the force according to how far the object is from an edge, i.e. the closer it is, the stronger the force?   
+* Research a force from physics and implement it as a vector.
+* Use the concept of forces to visualize some input (could be data, literal example would be get windspeed online and translate to a wind force, but feel free to think more abstractly)
+
+## Blog posts
+1. Document your process of creating your code sketch. 
+2. TBA, questions about our visit to NYSCI.
+
+## Sketch and blog links
+* David:
+* Lucas:
+* Christos:
+* Mounir: 
+* Aadi:
+* Rami:
+* Tarmo:
+* Tanya:
+* Shantanu: 
+* Jin:
+* Himal:
+* Gene: 
+* Chandan:
