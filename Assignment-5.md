@@ -46,7 +46,7 @@ password: you'll have to e-mail me
 * David: [ActiveSoundVisualizer] (http://p5ide.herokuapp.com/view/56974042008b7703009e1625)
 * Lucas: [PAC-MAN Chase](http://lf1345.nyuad.im/imageLoading/), [Beat Maker](http://lf1345.nyuad.im/beats/), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/13/ghosts-and-sounds/)
 * Christos: [Time Travel 2.0] (http://cz930.nyuad.im/image_homework/)
-* Mounir: [Animal Switcher] (http://mke255.nyuad.im/Assignment5/) (Open in Firefox)
+* Mounir: [Animal Switcher] (http://mke255.nyuad.im/Assignment5/) (Open in Firefox), [Blog Post] (http://mke255.nyuad.im/blog/2016/01/14/interactive-media/)
 * Aadi: [Abstract Art Maker] (http://aj1566.nyuad.im/abstractArt/), [Guy Fawkes Mask (Working in Firefox)] (http://aj1566.nyuad.im/mask/), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/13/homework-5/)
 * Rami: [Noise detector] (https://p5ide.herokuapp.com/view/5695d42f859314030014f2e4), [Blog Post] (http://rha257.nyuad.im/blog/index.php/2016/01/13/homework-5/)
 * Tarmo: [Zebras roaming (Working!)] (http://tk1578.nyuad.im/zebra_final/) [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/14/homework-5-blog-post-trip-to-second-story/)
