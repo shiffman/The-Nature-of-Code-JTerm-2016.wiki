@@ -57,7 +57,7 @@ Today's assignment is about working with data.  If you prefer, you are not requi
 * David: [Interstellar] (http://p5ide.herokuapp.com/view/56985f159d025d0300ac5a6c)
 * Lucas: [YouTube View Count (API does not pull data yet)](http://p5ide.herokuapp.com/view/569718d7008b7703009e1607), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/14/json-and-youtube/)
 * Christos: [Currency Exchange Rates] (http://p5ide.herokuapp.com/view/56971cb4008b7703009e1615), [Blog Post] (http://cz930.nyuad.im/blog/2016/01/14/part-vi-apis-and-rockwell/)
-* Mounir: 
+* Mounir: [Quantum Random Number Generator] (http://p5ide.herokuapp.com/view/5698988b9d025d0300ac5a82)
 * Aadi: [Pokemon Search Engine](http://p5ide.herokuapp.com/view/5696f3d1008b7703009e15f8), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/14/homework-6/)
 * Rami: [Blog Post](http://rha257.nyuad.im/blog/?p=26)
 * Tarmo: [Stock Quote Financials Search (Data not coming through)] (http://p5ide.herokuapp.com/view/56972caf008b7703009e161e),   [Blog Post](http://tk1578.nyuad.im/blog/2016/01/14/homework-6-and-visiting-rockwell-group/)
