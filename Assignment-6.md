@@ -66,4 +66,4 @@ Today's assignment is about working with data.  If you prefer, you are not requi
 * Jin: [Spotify](http://js8544.nyuad.im/spotify/index.html),[Blog Post](http://js8544.nyuad.im/blog/2016/01/14/assignment-6/)
 * Himal: [Facebook Profile Picture Pixelator] (http://thecodeater.github.io/assignment-6/)
 * Gene: [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/14/assignment-6-external-data-source/)
-* Chandan:
+* Chandan: [Blog post] (http://ckm303.nyuad.im/blog/?p=23)
