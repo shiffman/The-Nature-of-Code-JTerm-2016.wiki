@@ -23,8 +23,13 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Simulate motion affecting _only_ the acceleration.   Create a formula for calculating a dynamic acceleration, one that changes over time based on any number of factors.  What happens if you make more than one object with an array?
 * Using forces, simulate a helium-filled balloon floating upward (and bouncing off the top of a window).  Can you add a wind force which changes over time, perhaps according to Perlin noise?
 * Create an example where instead of objects bouncing off the edge of the wall, an invisible force pushes back on the objects to keep them in the window.  Can you weight the force according to how far the object is from an edge, i.e. the closer it is, the stronger the force?   
-* Research a force from physics and implement it as a vector.
 * Use the concept of forces to visualize some input (could be data, literal example would be get windspeed online and translate to a wind force, but feel free to think more abstractly)
+* You could also try one of these exercises about steering behaviors
+    * Implement seeking a moving target, often referred to as “pursuit.“  In this case, your desired velocity won't point towards the object's current location, rather its “future“ location as extrapolated based on its current velocity.
+    * Create a sketch where a Vehicle's maximum force and maximum speed do not remain constant, but rather vary according to environmental factors.
+    * Create a flow field based on image data
+    * Create a flocking simulation where all of the parameters (separation weight, cohesion weight, alignment weight, maximum force, maximum speed) change over time.  They could be controlled by Perlin noise or by user interaction.
+    * Build a creature with many steering behaviors.  Think about ways to vary the weights of these behaviors so that you can dial those behaviors up and down, mixing and matching on the fly.    How are creatures' initial weights set?  What rules drive how the weights change over time?
 
 ## Blog posts
 1. Document your process of creating your code sketch. 
