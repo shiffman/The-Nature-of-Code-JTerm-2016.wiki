@@ -4,7 +4,9 @@
 * Note that all the "nature of code" materials are written with Processing in mind.  However, you can find [p5.js versions of all examples here](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js).
 * [Nature of Code Chapter 1](http://natureofcode.com/book/chapter-1-vectors/)
 * [Nature of Code Chapter 2](http://natureofcode.com/book/chapter-2-forces/)
-* If you want to try looking at a physics engine like box2d or toxiclibs you might consider reading [Chapter 5](http://natureofcode.com/book/chapter-5-physics-libraries/) as well. 
+* If you want to try looking at a physics engine like box2d or toxiclibs you might consider reading [Chapter 5](http://natureofcode.com/book/chapter-5-physics-libraries/) as well.
+* For more about steering behaviors and complexity, read [http://natureofcode.com/book/chapter-6-autonomous-agents/](Chapter 6) from Nature of Code
+* [1999 paper "Steering Behaviors for Autonomous Characters](http://www.red3d.com/cwr/papers/1999/gdc99steer.html) by Craig Reynolds 
 * Computational Beauty of Nature: Introduction
 * Computational Beauty of Nature: Chapter 16
 
