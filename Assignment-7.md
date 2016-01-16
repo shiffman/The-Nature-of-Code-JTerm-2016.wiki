@@ -30,6 +30,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 1. Document your process of creating your code sketch. 
 2. Write reactions to the [Connected Worlds](http://design-io.com/projects/ConnectedWorlds/) exhibit.  Some ideas to write about (but not required.)
   * What connections do you see between physics simulation and steering behaviors and the exhibit?
+  * If you were making connected worlds, how would you go about beginning the project / how would you tackle it or break it down?
   * What interactions felt clear/obvious, what were harder to discover?
   * What is the role of narrative in the exhibit?  Is there a story?
   * Did you have any frustrations? Did you understand what was being represented?
