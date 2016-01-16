@@ -28,7 +28,12 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 
 ## Blog posts
 1. Document your process of creating your code sketch. 
-2. TBA, questions about our visit to NYSCI.
+2. Write reactions to the [Connected Worlds](http://design-io.com/projects/ConnectedWorlds/) exhibit.  Some ideas to write about (but not required.)
+  * What connections do you see between physics simulation and steering behaviors and the exhibit?
+  * What surprised you most about the exhibit?
+  * Was there anything confusing or unclear about how it worked?
+  * How does the exhibit encourage collaboration amongst the visitors?
+  * What interactions were most effective / least effective?
 
 ## Sketch and blog links
 * David:
