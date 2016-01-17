@@ -48,7 +48,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Christos:
 * Mounir: 
 * Aadi: [Cannon Game Revised] (http://p5ide.herokuapp.com/view/5699b6a2c036dd0300e2a690)
-* Rami: [Basket game] (http://p5ide.herokuapp.com/view/5699f689c036dd0300e2a693)
+* Rami: [Basket game] (http://p5ide.herokuapp.com/view/5699f689c036dd0300e2a693), [Blog Post] (http://rha257.nyuad.im/blog/index.php/2016/01/17/assignment-7/)
 * Tarmo:
 * Tanya:
 * Shantanu: 
