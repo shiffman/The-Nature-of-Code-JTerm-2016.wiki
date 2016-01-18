@@ -44,7 +44,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 
 ## Sketch and blog links
 * David: [BuzzingParticles] (http://p5ide.herokuapp.com/view/569d540c74aec9030058e2dc)
-* Lucas:
+* Lucas: [Underwater Bubbles](http://p5ide.herokuapp.com/view/569bfed19308ec0300de58d0), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/18/bubbles-and-connected-worlds/)
 * Christos:
 * Mounir: 
 * Aadi: [Cannon Game Revised] (http://p5ide.herokuapp.com/view/5699b6a2c036dd0300e2a690)
