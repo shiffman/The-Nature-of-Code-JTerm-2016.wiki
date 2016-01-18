@@ -12,7 +12,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 
 ## Add link to your proposal
 * David:
-* Lucas:
+* Lucas: [Visual Weather](http://lf1345.nyuad.im/blog/2016/01/18/project-proposal/)
 * Christos:
 * Mounir: 
 * Aadi: 
