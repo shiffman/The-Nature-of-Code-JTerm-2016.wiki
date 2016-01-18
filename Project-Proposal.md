@@ -16,7 +16,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Christos:
 * Mounir: 
 * Aadi: 
-* Rami: [Final project proposal], (http://rha257.nyuad.im/blog/index.php/2016/01/18/final-project-proposal/)
+* Rami: [Final project proposal] (http://rha257.nyuad.im/blog/index.php/2016/01/18/final-project-proposal/)
 * Tarmo:
 * Tanya:
 * Shantanu: 
