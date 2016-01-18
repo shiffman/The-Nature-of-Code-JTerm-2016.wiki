@@ -43,7 +43,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
   * What would you like to see in a "Connected Worlds 2.0"?
 
 ## Sketch and blog links
-* David:
+* David: [BuzzingParticles] (http://p5ide.herokuapp.com/view/569d540c74aec9030058e2dc)
 * Lucas:
 * Christos:
 * Mounir: 
