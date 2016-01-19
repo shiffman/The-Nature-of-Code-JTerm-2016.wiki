@@ -10,7 +10,7 @@ _**The due date for the project is Friday, Jan 22nd, however if you would like m
 * Link to running project
 
 ## Thursday, January 21
-* 10:00 am -- Workshop time in the classroom
+* 10:00 am -- Workshop time in the classroom (You are also welcome and encouraged to attend any [ITP unconference sessions](http://itp.nyu.edu/unconference/).
 * 2:30 pm -- Final presentations in class
 * 4:00 pm -- Course evaluations
 
