@@ -20,7 +20,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Tarmo: [ Final Project Proposal - S&P 500 index timeline ](http://tk1578.nyuad.im/blog/2016/01/19/final-project-proposal-sp-500-index-timeline/)
 * Tanya:
 * Shantanu: [Final Project - F1 visualization](http://sb5455.nyuad.im/blog/2016/01/19/final-project-proposal/)
-* Jin:
+* Jin:[Final Project - Graphing Calculator] (http://js8544.nyuad.im/blog/2016/01/19/final-project-proposal/)
 * Himal:
 * Gene: 
 * Chandan:
