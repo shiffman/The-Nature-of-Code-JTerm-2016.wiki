@@ -18,3 +18,16 @@ _**The due date for the project is Friday, Jan 22nd, however if you would like m
 * 9:30am - 11:00am -- Breakfast and exhibition. **Bring your laptop to set up in the ITP lounge with your project running!**
 
 ### Links to sketch and blog post:
+* David: 
+* Lucas:
+* Christos: 
+* Mounir: 
+* Aadi:
+* Rami: 
+* Tarmo: 
+* Tanya: 
+* Shantanu: 
+* Jin:
+* Himal:
+* Gene:
+* Chandan:
