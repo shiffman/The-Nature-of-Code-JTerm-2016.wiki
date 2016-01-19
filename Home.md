@@ -8,6 +8,7 @@
 * [Assignment #7](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Assignment-7)
 * [Project Proposal](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Project-Proposal)
 * [Final Project Workshop](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Final-Project-Workshop)
+* [Final Project Presentations](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Final-Project-Presentations)
 
 ## Other
 * [Inspiration](https://github.com/shiffman/The-Nature-of-Code-JTerm-2016/wiki/Inspiration)
