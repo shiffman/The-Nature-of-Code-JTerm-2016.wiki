@@ -55,4 +55,4 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Jin:[Basketball] (http://p5ide.herokuapp.com/view/569d545d74aec9030058e2e4)
 * Himal: [Balloons] (http://thecodeater.github.io/assignment-7-box2d)
 * Gene:
-* Chandan:
+* Chandan: [vectors] (http://ckm303.nyuad.im/vectors/) [Blog Post] (http://ckm303.nyuad.im/blog/?p=28)
