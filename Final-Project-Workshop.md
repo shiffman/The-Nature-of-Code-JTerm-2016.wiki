@@ -6,7 +6,7 @@ Both of these days are open time for you to work on your projects at ITP and I'l
 ## Wednesday, January 20
 
 #### 10am - 12:30pm
-* Rami - Around 11 am
+* Rami - 11 am
 
 #### 2pm
 * **Genetic Algorithms Workshop in room 50**
