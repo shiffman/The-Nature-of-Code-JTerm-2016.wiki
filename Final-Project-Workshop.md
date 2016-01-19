@@ -7,6 +7,7 @@ Both of these days are open time for you to work on your projects at ITP and I'l
 
 #### 10am - 12:30pm
 * Rami - 11 am
+  Tarmo - 10.30 am
 
 #### 2pm
 * **Genetic Algorithms Workshop in room 50**
