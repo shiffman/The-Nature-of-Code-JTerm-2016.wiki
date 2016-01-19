@@ -21,6 +21,6 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Tanya:
 * Shantanu: [Final Project - F1 visualization](http://sb5455.nyuad.im/blog/2016/01/19/final-project-proposal/)
 * Jin:[Final Project - Graphing Calculator] (http://js8544.nyuad.im/blog/2016/01/19/final-project-proposal/)
-* Himal:
+* Himal: [Final Project: Real-time Earthquake Visualization] (http://hs2973.nyuad.im/blog/2016/01/19/final-project-proposal-real-time-earthquake-visualization/)
 * Gene: 
 * Chandan:
