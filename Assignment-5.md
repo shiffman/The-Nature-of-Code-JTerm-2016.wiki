@@ -50,7 +50,7 @@ password: you'll have to e-mail me
 * Aadi: [Abstract Art Maker] (http://aj1566.nyuad.im/abstractArt/), [Guy Fawkes Mask (Working in Firefox)] (http://aj1566.nyuad.im/mask/), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/13/homework-5/)
 * Rami: [Noise detector] (https://p5ide.herokuapp.com/view/5695d42f859314030014f2e4), [Blog Post] (http://rha257.nyuad.im/blog/index.php/2016/01/13/homework-5/)
 * Tarmo: [Zebras roaming (Working!)] (http://tk1578.nyuad.im/zebra_final/) [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/14/homework-5-blog-post-trip-to-second-story/)
-* Tanya: [Music in the Air!] (http://tb1561.nyuad.im/HM_5_Music_in_the_air/), [Uncovering the Apple] (http://tb1561.nyuad.im/HW%205_Apple/), [Blog Post]
+* Tanya: [Music in the Air!] (http://tb1561.nyuad.im/HM_5_Music_in_the_air/), [Uncovering the Apple] (http://tb1561.nyuad.im/HW%205_Apple/), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/19/assignment-5-image-matters-and-thoughts-on-second-story/)
 * Shantanu:[Mosaic generator](http://sb5455.nyuad.im/curry_mosaic/)
 * Jin: [Pointillism](http://js8544.nyuad.im/random_movement_drawing/),[Blog Post](http://js8544.nyuad.im/blog/2016/01/13/assignment-5/)
 * Himal: [Pixel Video Creator](http://thecodeater.github.io/assignment-5/), [Blog Post](http://hs2973.nyuad.im/blog/2016/01/13/assignment-5-video-pixels/)
