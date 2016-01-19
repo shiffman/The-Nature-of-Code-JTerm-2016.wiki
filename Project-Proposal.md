@@ -13,7 +13,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 ## Add link to your proposal
 * David:
 * Lucas: [Visual Weather](http://lf1345.nyuad.im/blog/2016/01/18/project-proposal/)
-* Christos:
+* Christos: [Zombies of Wall Street] (http://cz930.nyuad.im/blog/2016/01/19/part-ix-zombies-of-wall-street/)
 * Mounir: 
 * Aadi: [Final Project Proposal] (http://aj1566.nyuad.im/blog/2016/01/19/final-project-proposal/)
 * Rami: [Final project proposal] (http://rha257.nyuad.im/blog/index.php/2016/01/18/final-project-proposal/)
