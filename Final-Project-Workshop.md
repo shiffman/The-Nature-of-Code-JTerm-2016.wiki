@@ -1,24 +1,19 @@
-Both of these days are open time for you to work on your projects at ITP and I'll be there and available to help.  You should come for at least one of the time slots below (but you can stay all day of course).  To help me organize the day, please indicate when you plan to come.  There is no punch-clock so you don't have to be exact. 
+Both of these days are open time for you to work on your projects at ITP and I'll be there and available to help.  You should come check in with me on Wednesday (but you can just hang around all day of course).  To help me organize, please indicate when you plan to come. There is no punch-clock so you don't have to be exact. 
 
 ## Wednesday, January 20
 
-### 10 am - 12:00 pm
+#### 10am - 12:30pm
 * name
-* etc
 
-### 1pm - 2pm
+#### 2pm
+* **Genetic Algorithms Workshop in room 50**
+
+#### 3pm - 4:30pm
 * name
-* etc
-
-### 2pm: Genetic Algorithms Workshop in room 50
-
-### 3:30pm - 4:30pm: Workshop
-* name
-* etc
 
 ## Thursday, January 21
 
-### 10am - 2pm: Workshop
+### 10am - 2pm: Open workshop time
 
-### 2:30pm - 4:30pm: Final Presentations
+### 2:30pm - 4:30pm: Final presentations
 
