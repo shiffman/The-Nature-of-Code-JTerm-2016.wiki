@@ -50,7 +50,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Aadi: [Cannon Game Revised] (http://p5ide.herokuapp.com/view/5699b6a2c036dd0300e2a690), [Blog Post] (http://aj1566.nyuad.im/blog/2016/01/19/homework-7/)
 * Rami: [Basket game] (http://p5ide.herokuapp.com/view/5699f689c036dd0300e2a693), [Blog Post] (http://rha257.nyuad.im/blog/index.php/2016/01/17/assignment-7/)
 * Tarmo:
-* Tanya: [Butterfly Jar] (http://p5ide.herokuapp.com/view/569d9df374aec9030058e33a) [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/19/assignment-7-connected-worlds-butterflies-and-a-jar-of-hope/)
+* Tanya: [Butterfly Jar] (http://p5ide.herokuapp.com/view/569d9df374aec9030058e33a), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/19/assignment-7-connected-worlds-butterflies-and-a-jar-of-hope/)
 * Shantanu: 
 * Jin:[Basketball] (http://p5ide.herokuapp.com/view/569d545d74aec9030058e2e4)
 * Himal: [Balloons] (http://thecodeater.github.io/assignment-7-box2d)
