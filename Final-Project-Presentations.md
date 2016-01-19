@@ -1,0 +1,20 @@
+### Final Projects
+_**The due date for the project is Friday, Jan 22nd, however if you would like more time to complete the blog post the absolute deadline is Monday, Jan 25 8am EST.**_  Add a link to your project running online and a blog post documenting your work.  It's up to you to figure out how to best document your project, if you are looking for some ideas here are some things to include.
+* Title
+* Brief written description (describe your process, what inspired you, what you struggled with, etc)
+* What are your next steps if you had more time?
+* What did you learn from "testing" your project with users (if you write your post after Friday).
+* Visual Documentation: screenshots, gif animation, video, sketches, etc.
+* References: links to related projects, code samples, etc.
+* Code citations (what examples and libraries did you use?)
+* Link to running project
+
+## Thursday, January 21
+* 10:00 am -- Workshop time in the classroom
+* 2:30 pm -- Final presentations in class
+* 4:00 pm -- Course evaluations
+
+## Friday, January 22
+* 9:30am - 11:00am -- Breakfast and exhibition. **Bring your laptop to set up in the ITP lounge with your project running!**
+
+### Links to sketch and blog post:
