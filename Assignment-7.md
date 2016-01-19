@@ -52,7 +52,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Tarmo: [Blog Post] (http://tk1578.nyuad.im/blog/2016/01/19/homework-7-connected-worlds-exhibit/)
 * Tanya: [Butterfly Jar] (http://p5ide.herokuapp.com/view/569d9df374aec9030058e33a), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/19/assignment-7-connected-worlds-butterflies-and-a-jar-of-hope/)
 * Shantanu: 
-* Jin:[Basketball] (http://p5ide.herokuapp.com/view/569d545d74aec9030058e2e4)
+* Jin:[Basketball] (http://p5ide.herokuapp.com/view/569d545d74aec9030058e2e4)[Blog Post](http://js8544.nyuad.im/blog/2016/01/19/assignment-7/)
 * Himal: [Balloons] (http://thecodeater.github.io/assignment-7-box2d), [Blog Post] (http://hs2973.nyuad.im/blog/2016/01/15/assignment-7-physics-bouncing-balls-updated/)
 * Gene:
 * Chandan: [vectors] (http://ckm303.nyuad.im/vectors/), [Blog Post] (http://ckm303.nyuad.im/blog/?p=28)
