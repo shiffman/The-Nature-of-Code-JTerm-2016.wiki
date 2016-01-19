@@ -1,4 +1,4 @@
-Both of these days are open time for you to work on your projects at ITP and I'll be there and available to help.  You should come check in with me on Wednesday (but you can just hang around all day of course).  To help me organize, please indicate when you plan to come. There is no punch-clock so you don't have to be exact. 
+Both of these days are open time for you to work on your projects at ITP and I'll be there and available to help.  You should come check in with me on Wednesday at least once (but you can just hang around all day of course).  To help me organize, please indicate when you plan to come. There is no punch-clock so you don't have to be exact. 
 
 **You are also welcome and encouraged to attend any [ITP unconference sessions](http://itp.nyu.edu/unconference/).**
 
