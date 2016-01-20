@@ -1,5 +1,5 @@
 ### Final Projects
-_**The due date for the project is Friday, Jan 22nd, however if you would like more time to complete the blog post the absolute deadline is Monday, Jan 25 8am EST.**_  Add a link to your project running online and a blog post documenting your work.  It's up to you to figure out how to best document your project, if you are looking for some ideas here are some things to include.
+_**The due date for the project is 8pm EST, Friday, Jan 22nd**_  Add a link to your project running online and a blog post documenting your work.  It's up to you to figure out how to best document your project, if you are looking for some ideas here are some things to include.
 * Title
 * Brief written description (describe your process, what inspired you, what you struggled with, etc)
 * What are your next steps if you had more time?
