@@ -15,6 +15,7 @@ Both of these days are open time for you to work on your projects at ITP and I'l
 #### 3pm - 4:30pm
 * Mounir - 3:30pm
 * Gene - 3 pm
+* Tanya- 4 PM
 
 ## Thursday, January 21
 
