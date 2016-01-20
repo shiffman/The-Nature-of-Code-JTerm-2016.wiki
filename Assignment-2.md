@@ -42,7 +42,7 @@
 * Christos:[FingerSpeed](http://p5ide.herokuapp.com/view/568dc61c2becba03000a89e8) , [Blog Post](http://cz930.nyuad.im/blog/2016/01/07/part-ii-fingerspeed/)
 * Tanya: [Rainstorm] (http://p5ide.herokuapp.com/view/5696c5b4008b7703009e15eb), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/13/assignment-two-storming-into-the-world-of-processing-js-and-p5-js/)
 * Mounir: [SETI2](http://p5ide.herokuapp.com/view/568e01f72becba03000a8a02) with multiple aliens and a background, [Blog Post] (http://mke255.nyuad.im/blog/2016/01/07/second-contact/)
-* David: [ChromaTreeFractal] (https://gist.github.com/davehcker/51899ffd16ddcbc6a49f)
+* David: [ChromaTreeFractal] (https://gist.github.com/davehcker/51899ffd16ddcbc6a49f), [Blog Post] (http://sa3904.nyuad.im/blog2/2016/01/19/conditions-loops-recursion-fun/)
 * Shantanu: [Line Spiral] (http://p5ide.herokuapp.com/view/568e47522becba03000a8a36), [Blog Post] (http://sb5455.nyuad.im/blog/2016/01/07/assignment-2-recursion/)
 * Jin: [Random Movement] (http://p5ide.herokuapp.com/view/568d0947f60b940300d5f1d7), [Blog Post] (http://js8544.nyuad.im/blog/2016/01/07/second-assignment/)
 * Himal: [Bouncing Balls] (http://p5ide.herokuapp.com/view/568e59672becba03000a8a4b), [Blog Post] (http://hs2973.nyuad.im/blog/2016/01/07/assignment-2-bouncing-balls/)
