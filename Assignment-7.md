@@ -43,7 +43,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
   * What would you like to see in a "Connected Worlds 2.0"?
 
 ## Sketch and blog links
-* David: [BuzzingParticles] (http://p5ide.herokuapp.com/view/569d540c74aec9030058e2dc)
+* David: [BuzzingParticles] (http://p5ide.herokuapp.com/view/569d540c74aec9030058e2dc), [Blog Post] (http://sa3904.nyuad.im/blog2/2016/01/20/daily-assignments-will-be-missed/)
 * Lucas: [Underwater Bubbles](http://p5ide.herokuapp.com/view/569bfed19308ec0300de58d0), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/18/bubbles-and-connected-worlds/)
 * Christos: [Bomber Game] (http://cz930.nyuad.im/physics_homework/), [Blog Post] (http://cz930.nyuad.im/blog/2016/01/19/part-viii-commencing-bombardment/)
 * Mounir: [Tanks] (http://p5ide.herokuapp.com/view/569e0b2874aec9030058e355), [Blog Post] (http://mke255.nyuad.im/blog/2016/01/20/connected-worlds-and-a-game-of-tanks/)
