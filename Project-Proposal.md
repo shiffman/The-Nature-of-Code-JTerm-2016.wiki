@@ -11,7 +11,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Links to in progress sketches that demonstrates any part of the idea.
 
 ## Add link to your proposal
-* David:
+* David: [Visualizing the Web] (http://sa3904.nyuad.im/blog2/2016/01/20/final-project-visualizing-the-web/)
 * Lucas: [Visual Weather](http://lf1345.nyuad.im/blog/2016/01/18/project-proposal/)
 * Christos: [Zombies of Wall Street] (http://cz930.nyuad.im/blog/2016/01/19/part-ix-zombies-of-wall-street/)
 * Mounir: [Interactive Solar System Simulator] (http://mke255.nyuad.im/blog/2016/01/19/interactive-solar-system-simulator/)
