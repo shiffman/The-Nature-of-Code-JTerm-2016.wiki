@@ -62,7 +62,7 @@ function draw() {
 * Christos: [Super Nova] (http://p5ide.herokuapp.com/view/568f19d9521878030068908d), [Blog Post] (http://cz930.nyuad.im/blog/2016/01/08/part-iii-apocalypse/)
 * Tanya: [Red Blood Cells floating through Plasma] (http://p5ide.herokuapp.com/view/568fad742cb2140300c7519c), [Blog Post] (http://tb1561.nyuad.im/blog/2016/01/08/assignment-three-a-visual-depiction-of-red-blood-cells-flowing-through-a-plasma-stream/)
 * Mounir: [Fractal Fireworks] (http://p5ide.herokuapp.com/view/568f40535218780300689097), [Blog Post] (http://mke255.nyuad.im/blog/2016/01/08/fractal-fireworks/)
-* David: [The NYU Flow] (http://p5ide.herokuapp.com/view/568fbe202cb2140300c751b9)
+* David: [The NYU Flow] (http://p5ide.herokuapp.com/view/568fbe202cb2140300c751b9), [Blog Post] ( http://sa3904.nyuad.im/blog2/2016/01/19/finally-oop/)
 * Shantanu: [Fireworks] (http://p5ide.herokuapp.com/view/568fd5242cb2140300c751cb), [Blog Post](http://sb5455.nyuad.im/blog/2016/01/08/assignment-3-boom/)
 * Jin: [Random Pattern] (http://p5ide.herokuapp.com/view/568ef2745218780300689067) [Blog Post](http://js8544.nyuad.im/blog/2016/01/08/keep-working/)
 * Himal: [Bouncing balls with Collisions (Incomplete)] (http://p5ide.herokuapp.com/view/568fb8022cb2140300c751ac)
