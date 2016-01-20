@@ -14,6 +14,7 @@ Both of these days are open time for you to work on your projects at ITP and I'l
 
 #### 3pm - 4:30pm
 * name
+* Gene - 3 pm
 
 ## Thursday, January 21
 
