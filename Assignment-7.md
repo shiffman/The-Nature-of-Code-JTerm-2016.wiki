@@ -54,5 +54,5 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Shantanu: 
 * Jin:[Basketball] (http://p5ide.herokuapp.com/view/569d545d74aec9030058e2e4)[Blog Post](http://js8544.nyuad.im/blog/2016/01/19/assignment-7/)
 * Himal: [Balloons] (http://thecodeater.github.io/assignment-7-box2d), [Blog Post] (http://hs2973.nyuad.im/blog/2016/01/15/assignment-7-physics-bouncing-balls-updated/)
-* Gene:
+* Gene: [Snow & Rain] (http://p5ide.herokuapp.com/view/569edfdeb686940300b929a5), [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/19/assignment-7-let-it-snow/)
 * Chandan: [vectors] (http://ckm303.nyuad.im/vectors/), [Blog Post] (http://ckm303.nyuad.im/blog/?p=28)
