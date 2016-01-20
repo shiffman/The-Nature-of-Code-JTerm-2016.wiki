@@ -19,7 +19,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 
 ### Links to sketch and blog post:
 * David: 
-* Lucas:
+* Lucas:[Visualizing the Weather](http://p5ide.herokuapp.com/view/569d4eb674aec9030058e2c7), [Blog Post]()
 * Christos: 
 * Mounir: 
 * Aadi:
