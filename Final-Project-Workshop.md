@@ -13,7 +13,7 @@ Both of these days are open time for you to work on your projects at ITP and I'l
 * **Genetic Algorithms Workshop in room 50**
 
 #### 3pm - 4:30pm
-* name
+* Mounir - 3:30pm
 * Gene - 3 pm
 
 ## Thursday, January 21
