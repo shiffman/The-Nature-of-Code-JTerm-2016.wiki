@@ -23,7 +23,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * Christos: 
 * Mounir: 
 * Aadi:
-* Rami: 
+* Rami: [Brick Breaker game] (http://rha257.nyuad.im/Brick%20breaker%20game/)
 * Tarmo: 
 * Tanya: 
 * Shantanu: 
