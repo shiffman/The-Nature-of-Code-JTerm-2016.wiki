@@ -27,7 +27,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * Tarmo: 
 * Tanya: 
 * Shantanu: 
-* Jin: [Graphing Calculator] (heep://js8544.nyuad.im/graphing_calculator/)
+* Jin: [Graphing Calculator] (http://js8544.nyuad.im/Graphing_Calculator/)
 * Himal:
 * Gene:
 * Chandan:
