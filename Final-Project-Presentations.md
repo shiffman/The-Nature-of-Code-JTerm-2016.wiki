@@ -25,7 +25,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * Aadi:
 * Rami: [Brick Breaker game] (http://rha257.nyuad.im/Brick%20breaker%20game/)
 * Tarmo: 
-* Tanya: 
+* Tanya: [Easy Chem] (http://tb1561.nyuad.im/FinalProject/)
 * Shantanu: 
 * Jin: [Graphing Calculator] (http://js8544.nyuad.im/Graphing_Calculator/)
 * Himal: [Earthquake Time-lapse Simulation] (http://thecodeater.github.io/earthquake-project)
