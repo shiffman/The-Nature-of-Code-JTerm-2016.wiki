@@ -28,6 +28,6 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * Tanya: 
 * Shantanu: 
 * Jin: [Graphing Calculator] (http://js8544.nyuad.im/Graphing_Calculator/)
-* Himal: [Earthquake Time-lapse Simulation] (thecodeater.github.io/earthquake-project)
+* Himal: [Earthquake Time-lapse Simulation] (http://thecodeater.github.io/earthquake-project)
 * Gene:
 * Chandan:
