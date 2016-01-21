@@ -19,7 +19,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 
 ### Links to sketch and blog post:
 * David: 
-* Lucas: [Visualizing the Weather](http://lf1345.nyuad.im/finalAssignment/), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/20/final-project-documentation/)
+* Lucas: [Visualizing the Weather](http://lf1345.nyuad.im/finalAssignment/), [Blog Post]()
 * Christos: 
 * Mounir: 
 * Aadi:
