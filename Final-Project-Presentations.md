@@ -20,7 +20,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 ### Links to sketch and blog post:
 * David: 
 * Lucas: [Visualizing the Weather](http://lf1345.nyuad.im/finalAssignment/), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/20/final-project-documentation/)
-* Christos: 
+* Christos: [Zombie Game (Does not work in browser)} (http://cz930.nyuad.im/Final_Project/)
 * Mounir: [Solar System Simulator] (http://mke255.nyuad.im/SSS/)
 * Aadi:
 * Rami: [Brick Breaker game] (http://rha257.nyuad.im/Brick%20breaker%20game/)
