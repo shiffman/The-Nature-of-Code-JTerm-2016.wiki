@@ -21,7 +21,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * David: 
 * Lucas: [Visualizing the Weather](http://lf1345.nyuad.im/finalAssignment/), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/20/final-project-documentation/)
 * Christos: 
-* Mounir: 
+* Mounir: [Solar System Simulator] (http://mke255.nyuad.im/SSS/)
 * Aadi:
 * Rami: [Brick Breaker game] (http://rha257.nyuad.im/Brick%20breaker%20game/)
 * Tarmo: [S&P 500 index timeline] (http://tk1578.nyuad.im/sp500_timeline_3/) [Blog Post](http://tk1578.nyuad.im/blog/2016/01/22/final-project-presentation-sp-500-index-timeline/)
