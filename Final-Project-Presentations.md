@@ -23,7 +23,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * Christos: [Zombie Game (Does not work in browser)] (http://cz930.nyuad.im/Final_Project/)
 * Mounir: [Solar System Simulator] (http://mke255.nyuad.im/SSS/)
 * Aadi:
-* Rami: [Brick Breaker game] (http://rha257.nyuad.im/Brick%20breaker%20game/)
+* Rami: [Brick Breaker game] (http://rha257.nyuad.im/Brick%20breaker%20game/), [Blog post been sent professor Shiffman by email]
 * Tarmo: [S&P 500 index timeline] (http://tk1578.nyuad.im/sp500_timeline_3/) [Blog Post](http://tk1578.nyuad.im/blog/2016/01/22/final-project-presentation-sp-500-index-timeline/)
 * Tanya:  [Chemistry Made Fun!] (http://tb1561.nyuad.im/FinalProject_EasyChem/)  ,  [BLOG POST] (http://tb1561.nyuad.im/blog/2016/01/22/final-project-easy-chem/)
 * Shantanu: [F1 Racing (best on 1080p screens)] (http://sb5455.nyuad.im/F1Racing/)
