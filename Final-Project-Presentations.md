@@ -30,5 +30,5 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * Shantanu: [F1 Racing (best on 1080p screens)] (http://sb5455.nyuad.im/F1Racing/)
 * Jin: [Graphing Calculator] (http://js8544.nyuad.im/Graphing_Calculator/)
 * Himal: [Earthquake Time-lapse Simulation] (http://thecodeater.github.io/earthquake-project)
-* Gene:
+* Gene: [Kaleidoscope] (http://p5ide.herokuapp.com/view/56a317bd7a6191030001aa86), [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/23/final-project-implementation-kaleidoscope/)
 * Chandan: [Dispenser] (http://p5ide.herokuapp.com/editor#?sketch=56a04369819a630300295d26), [Blog](http://ckm303.nyuad.im/blog/?p=30)
