@@ -18,7 +18,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * 9:30am - 11:00am -- Breakfast and exhibition. **Bring your laptop to set up in the ITP lounge with your project running!**
 
 ### Links to sketch and blog post:
-* David: 
+* David: [WebVis] (https://github.com/davehcker/WebVis), [Blog Post] (http://sa3904.nyuad.im/blog2/2016/01/22/final-project-making-it-happen/)
 * Lucas: [Visualizing the Weather](http://lf1345.nyuad.im/finalAssignment/), [Blog Post](http://lf1345.nyuad.im/blog/2016/01/20/final-project-documentation/)
 * Christos: [Zombie Game (Does not work in browser)] (http://cz930.nyuad.im/Final_Project/),  [Blog Post] (http://cz930.nyuad.im/blog/2016/01/23/part-x-the-apocalypse/)
 * Mounir: [Solar System Simulator] (http://mke255.nyuad.im/SSS/), [Blog Post] (http://mke255.nyuad.im/blog/2016/01/23/46/)
