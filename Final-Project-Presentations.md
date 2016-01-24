@@ -28,7 +28,7 @@ _**The due date for final documentation of the project is 8pm EST, Friday, Jan 2
 * Tarmo: [S&P 500 index timeline] (http://tk1578.nyuad.im/sp500_timeline_3/) [Blog Post](http://tk1578.nyuad.im/blog/2016/01/22/final-project-presentation-sp-500-index-timeline/)
 * Tanya:  [Chemistry Made Fun!] (http://tb1561.nyuad.im/FinalProject_EasyChem/)  ,  [BLOG POST] (http://tb1561.nyuad.im/blog/2016/01/22/final-project-easy-chem/)
 * Shantanu: [F1 Racing (best on 1080p screens)] (http://sb5455.nyuad.im/F1Racing/)
-* Jin: [Graphing Calculator] (http://js8544.nyuad.im/Graphing_Calculator/)
+* Jin: [Graphing Calculator] (http://js8544.nyuad.im/Graphing_Calculator/) [Blog](http://js8544.nyuad.im/blog/2016/01/21/final-project-documentation/)
 * Himal: [Earthquake Time-lapse Simulation] (http://thecodeater.github.io/earthquake-project), [Blog Post (Work under progress)] (http://hs2973.nyuad.im/blog/2016/01/21/final-project-earthquake-time-lapse-simulation/)
 * Gene: [Kaleidoscope] (http://p5ide.herokuapp.com/view/56a317bd7a6191030001aa86), [Blog Post] (http://ec2911.nyuad.im/blog/2016/01/23/final-project-implementation-kaleidoscope/)
 * Chandan: [Dispenser] (http://p5ide.herokuapp.com/editor#?sketch=56a04369819a630300295d26), [Blog](http://ckm303.nyuad.im/blog/?p=30)
